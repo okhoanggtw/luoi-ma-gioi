@@ -1,0 +1,147 @@
+# Claude tự tìm trên Threads, đã duyệt chữ. Dựng: dung_video.bat 28
+mode: thread
+code: 28
+tone: funny
+title: Làm bài nhóm khi đi du học
+hook: Làm bài nhóm ở nước ngoài còn khổ hơn ở Việt Nam?
+hook_title: Bài nhóm ở nước ngoài?!
+music: assets/music/tatamusic-funny-funny-music-595118.mp3
+hook_sfx: assets/sfx/sfx5.mp3
+scenes:
+- image: post.png
+  text: Làm bài nhóm khi đi du học, nó khốn nạn hơn cả làm bài nhóm lúc ở Việt Nam
+    nữa!
+  blur_top: 0
+  blur: []
+- image: c1.png
+  text: Team có ba đứa. Buổi học gần hai tiếng thì một đứa đến muộn một tiếng, một
+    đứa năm phút cuối mới đến. Làm bài thì mất hút, cứ phải giục. Deadline đến đít
+    rồi vẫn lấy lý do not feeling well để câu giờ.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.20754716981132076
+  - - 0
+    - 0
+    - 0.1
+    - 0.39622641509433965
+  sfx: assets/sfx/sfx1.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c2.png
+  text: Bây giờ chia nhóm ra làm mấy phần, t làm phần cuối, phải đợi mấy đứa làm các
+    phần trước để khớp nội dung, mà chúng nó gửi muộn với sơ sài, thế là t lại phải
+    tự lên draft cho cả bài.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.20253164556962025
+  - - 0
+    - 0
+    - 0.1
+    - 0.3848101265822785
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c3.png
+  text: Mình lên mạng chửi đổng vì mình hèn, mình không dám chửi thẳng mặt mấy đứa
+    teammate.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.23357664233576642
+  - - 0
+    - 0
+    - 0.1
+    - 0.4437956204379562
+  sfx: assets/sfx/shelvis_makes_games-sus-meme-sound-181271.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c4.png
+  text: T cô đơn từ ngoài đời, giờ vào tận cả group assignment.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.27586206896551724
+  - - 0
+    - 0
+    - 0.1
+    - 0.5241379310344827
+  sfx: assets/sfx/shelvis_makes_games-sus-meme-sound-181271.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c5.png
+  text: Đi du học mới chợt hiểu ra tại sao chương trình cứ dạy đi dạy lại teamworking
+    skills.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3225806451612903
+  - - 0
+    - 0
+    - 0.1
+    - 0.4774193548387097
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c6.png
+  text: Có đứa thẳng đuột luôn, bảo từ bé đến giờ t chưa thuyết trình nhóm bao giờ.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3089430894308943
+  - - 0
+    - 0
+    - 0.1
+    - 0.47479674796747967
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c7.png
+  text: T không dám chê học sinh nước ngoài teamwork kém. Thật ra chúng nó cũng có
+    trách nhiệm, nhưng toàn hoàn thành đúng phần mình, không bàn bạc gì thêm. Nhưng
+    t thấy skill teamwork của học sinh Việt Nam đỉnh thật.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.25
+  - - 0
+    - 0
+    - 0.1
+    - 0.4
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+  - flash
+cta: Bạn nghĩ sao? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: 'Làm bài nhóm ở đâu cũng có đứa mất tích. Nhóm bạn có ai như vậy không?
+
+  #docthread #threads #sinhvien #lambainhom #duhoc
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook

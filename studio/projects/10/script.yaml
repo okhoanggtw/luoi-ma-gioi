@@ -1,0 +1,23 @@
+# Quay màn hình theo đúng thứ tự các cảnh, lưu thành raw.mp4 trong thư mục này.
+# Tùy chọn mỗi cảnh: zoom: [x, y, rộng, cao] (tỉ lệ 0-1), clip: "00:05-00:12", keys: "Ctrl + E"
+code: 10
+title: Ghi chú buổi học tự động bằng AI
+headline: Không cần chép bài nữa
+hook: Thầy giảng nhanh quá, ghi không kịp? Để AI ghi.
+scenes:
+- text: Xin phép thầy cô trước, rồi ghi âm buổi học.
+- text: Tải file ghi âm lên NotebookLM.
+- text: 'Gõ: tóm tắt bài giảng thành dàn ý, liệt kê các khái niệm mới và những phần thầy nhấn mạnh.'
+- text: Có luôn dàn ý, khái niệm, và bạn có thể hỏi lại bất kỳ đoạn nào.
+cta: Micro cài áo thu âm rõ hơn hẳn điện thoại, ở link bio, mã số 10.
+product_line: Micro cài áo
+caption: 'Không cần chép bài nữa 🎙️ Mã số 10 ở link bio (có link tiếp thị liên kết)
+
+  #notebooklm #ghichu #sinhvien #AI #hoctap
+
+  '
+post_at: '2026-11-09 21:00'
+platforms:
+- TikTok
+- YouTube
+- Facebook

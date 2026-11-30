@@ -1,0 +1,118 @@
+# Claude tự tìm trên Threads, đã duyệt chữ. Dựng: dung_video.bat 32
+mode: thread
+code: 32
+tone: funny
+title: Ngủ quên lỡ thi cuối kỳ
+hook: Ngủ quên, lỡ luôn kỳ thi cuối kỳ thì làm sao?
+hook_title: Ngủ quên lỡ thi?!
+music: assets/music/tatamusic-funny-funny-music-595118.mp3
+hook_sfx: assets/sfx/sfx5.mp3
+scenes:
+- image: post.png
+  text: Chuyện là, t đã rớt môn do ngủ quên, không đi thi cuối kỳ. Hôm qua t thức
+    trắng ở quán cà phê để học bài, và t ngất luôn. Ai cho t lời khuyên làm sao để
+    vượt qua cảm giác này đi. Suy sụp thật sự.
+  blur_top: 0
+  blur: []
+- image: c1.png
+  text: Ờm thì t phải tìm việc làm thêm để kiếm tiền học lại rồi. Không dám nói ba
+    mẹ.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.29069767441860467
+  - - 0
+    - 0
+    - 0.1
+    - 0.45348837209302323
+  sfx: assets/sfx/sfx1.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c2.png
+  text: Nhanh chân đi khám để nộp đơn xét vắng thi, vẫn rẻ hơn học lại và đỡ tốn thời
+    gian. Năm nhất t cũng bị một lần vậy, sáng có lịch thi là chiều t đi khám nộp
+    luôn.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.27898550724637683
+  - - 0
+    - 0
+    - 0.1
+    - 0.422463768115942
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c3.png
+  text: Học khi đối thủ đi ngủ. Ngất khi đối thủ đi thi. Đang buồn mà cũng phải cười
+    luôn á bạn.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.16981132075471697
+  - - 0
+    - 0
+    - 0.1
+    - 0.27735849056603773
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c4.png
+  text: Hồi đó t cũng thức trắng, xong còn một tiếng nữa thi thì t ngất luôn. Lúc
+    đó t hoảng lắm, nhưng anh chị trong trường chỉ cần có giấy nhập viện là sẽ được
+    thi lại. T làm theo và được thi lại thật, mỗi tội tốn bốn trăm nghìn tiền viện.
+    Nhưng này chắc cũng tùy trường. Cố lên nhen, rồi cũng qua hết.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3046875
+  - - 0
+    - 0
+    - 0.1
+    - 0.42031250000000003
+  sfx: assets/sfx/sfx3.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c5.png
+  text: Ngủ quên do giờ sinh hoạt thiếu khoa học. Và sau khi trượt môn, vẫn tiếp tục
+    sống thiếu khoa học bằng cách ra quán cà phê học bài rồi ngất. Biết sai mà không
+    biết sửa thì ai khuyên được.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.2427536231884058
+  - - 0
+    - 0
+    - 0.1
+    - 0.4166666666666667
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+  - flash
+cta: Bạn nghĩ sao? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: 'Học khi đối thủ đi ngủ, ngất khi đối thủ đi thi. Đừng thức trắng trước ngày
+  thi nha!
+
+  #docthread #threads #sinhvien #thicuoiky #fyp
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook

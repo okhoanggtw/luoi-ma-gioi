@@ -1,0 +1,26 @@
+# Video ảnh sản phẩm (affiliate): ảnh sp1.jpg ... sp5.jpg lấy từ trang sản phẩm Shopee / Product Feed.
+# CHỜ: tên, giá, số sao/lượt bán thật của 5 món + link Custom Link (Sub_id1 = v13). Chỉ nói "mình dùng" nếu dùng thật.
+code: 13
+title: Phòng trọ lạnh mà không tốn điện - 5 món dưới 200k
+headline: Phòng trọ lạnh? 5 món dưới 200k
+hook: Phòng trọ lạnh buốt mà không muốn tốn tiền điện? Năm món dưới hai trăm nghìn này cứu bạn.
+display_replace:
+  hai trăm nghìn: 200K
+scenes:
+- text: Một. (tên món 1), (vì sao giữ ấm tốt), giá chỉ khoảng (giá).
+  image: sp1.jpg
+- text: Hai. (tên món 2), ...
+  image: sp2.jpg
+- text: Ba. (tên món 3), ...
+  image: sp3.jpg
+- text: Bốn. (tên món 4), ...
+  image: sp4.jpg
+- text: Năm. (tên món 5), ...
+  image: sp5.jpg
+cta: Cả năm món ở link bio, mã số 13. Nhập 13 là thấy hết.
+product_line: 5 món giữ ấm phòng trọ
+caption: |
+  Phòng trọ lạnh mà không tốn điện 🥶 5 món dưới 200k. Mã số 13 ở link bio (có link tiếp thị liên kết)
+  #phongtro #sinhvien #muadong #shopee #giuam
+post_at: '2026-11-05 20:00'
+platforms: [TikTok, YouTube, Facebook]

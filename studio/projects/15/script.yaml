@@ -1,0 +1,89 @@
+# Tạo tự động từ C:\Users\4stuh\Desktop\thread\t2. Kiểm tra lại chữ (text:) rồi chạy: dung_video.bat 15
+mode: thread
+code: 15
+title: Càng lớn càng cần ít thứ để hạnh phúc
+hook: Có phải càng lớn, mình càng cần ít thứ để thấy hạnh phúc không?
+hook_title: Càng lớn càng dễ hạnh phúc?
+scenes:
+- image: post.png
+  text: Dạo này tao có một thắc mắc. Có phải càng lớn, mình càng không cần những điều quá to tát để cảm thấy hạnh phúc không? Kiểu chỉ cần hôm nay có cơm ngon, công việc ổn, ngủ ngon là đủ vui rồi.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.22586872586872586
+  - - 0
+    - 0
+    - 0.1
+    - 0.3185328185328185
+- image: c1.png
+  text: Mình nghĩ bạn đã trải qua nhiều thứ, nhận ra điều bình yên từ những điều giản dị á.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.39669421487603307
+  - - 0
+    - 0
+    - 0.1
+    - 0.5900826446280992
+- image: c2.png
+  text: Không phải là do càng lớn, mà là do đã trải qua đủ nhiều chuyện. Một người chưa từng nằm lăn lóc ở hành lang bệnh viện sẽ không hiểu được đặt lưng lên cái giường nhà mình đáng vui sướng cỡ nào. Vậy đó.
+  blur_top: 0.15
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.09671945701357466
+  - - 0
+    - 0
+    - 0.1
+    - 0.20531674208144796
+  - - 0
+    - 0.6271493212669683
+    - 0.31684210526315787
+    - 0.10927601809954754
+  - - 0
+    - 0.6271493212669683
+    - 0.11894736842105263
+    - 0.19773755656108605
+- image: c3.png
+  text: Hạnh phúc với tớ chỉ cần thức dậy, còn ăn ngon, mặc ấm, xe đầy xăng, điện thoại đầy pin, đêm ngủ tròn giấc, ba mẹ vẫn ở đó. Sống một đời bình thường là một điều phi thường mà.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.25903614457831325
+  - - 0
+    - 0
+    - 0.1
+    - 0.39638554216867466
+- image: c4.png
+  text: Tớ ba mươi tư tuổi. Nếu tớ nói chỉ cần một người nhắn hỏi "anh ăn cơm chưa?" đã khiến tớ vui, thì bạn có tin không?
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3115942028985507
+  - - 0
+    - 0
+    - 0.1
+    - 0.47681159420289854
+cta: Còn với bạn, hạnh phúc đơn giản là gì? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: 'Càng lớn càng cần ít thứ để thấy hạnh phúc 🥹 Với bạn hạnh phúc đơn giản là gì?
+
+  #docthread #chualanh #hanhphuc #sinhvien #dilam
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook
+hook_fx: []
+music: assets/music/calm/fassounds-good-night-lofi-cozy-chill-music-160166.mp3
+music_volume: 0.045

@@ -1,0 +1,25 @@
+# Quay màn hình theo đúng thứ tự các cảnh, lưu thành raw.mp4 trong thư mục này.
+# Tùy chọn mỗi cảnh: zoom: [x, y, rộng, cao] (tỉ lệ 0-1), clip: "00:05-00:12", keys: "Ctrl + E"
+code: 6
+title: Sửa CV theo từng JD bằng AI
+headline: Mỗi JD một CV, để AI làm
+hook: CV gửi hai mươi nơi không ai gọi? Có thể do lỗi này.
+display_replace:
+  hai mươi: '20'
+scenes:
+- text: Mỗi công ty tuyển một kiểu, dùng một CV cho tất cả là thiệt.
+- text: 'Dán CV và mô tả công việc, gõ: liệt kê năm kỹ năng JD yêu cầu mà CV chưa thể hiện.'
+- text: 'Tiếp: viết lại phần kinh nghiệm theo công thức động từ cộng kết quả có số liệu. Không bịa thêm kinh nghiệm.'
+- text: 'Trước: làm web bán hàng. Sau: xây API thanh toán, giảm thời gian xử lý đơn bốn mươi phần trăm.'
+cta: Cuốn sách kỹ năng xin việc mình thấy đáng đọc nhất ở link bio, mã số 06.
+product_line: Sách kỹ năng xin việc
+caption: 'Mỗi JD một CV, để AI làm phần khó 💼 Mã số 06 ở link bio (có link tiếp thị liên kết)
+
+  #cv #xinviec #thuctap #chatgpt #sinhvien
+
+  '
+post_at: '2026-11-06 07:00'
+platforms:
+- TikTok
+- YouTube
+- Facebook

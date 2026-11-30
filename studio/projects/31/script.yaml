@@ -1,0 +1,137 @@
+# Claude tự tìm trên Threads, đã duyệt chữ. Dựng: dung_video.bat 31
+mode: thread
+code: 31
+tone: funny
+title: Làm thêm 20k một giờ
+hook: Bạn đang làm thêm bao nhiêu một giờ?
+hook_title: Làm thêm 20k/giờ?!
+music: assets/music/andriih-funny-funny-music-613328.mp3
+hook_sfx: assets/sfx/sfx5.mp3
+scenes:
+- image: post.png
+  text: Dear mấy đứa sinh viên, làm ơn ở khu vực một thì hãy chọn chỗ làm thêm trên
+    hai lăm nghìn rưỡi một giờ dùm cái. Việc các bạn chấp nhận mức lương hai mươi
+    nghìn là đang tiếp tay cho mấy chủ tiệm hãm ấy.
+  blur_top: 0
+  blur: []
+- image: c1.png
+  text: Bố mẹ ở quê trả lương cho nhân viên mười hai triệu một tháng, sáng đi đúng
+    giờ, chiều về đúng giờ. Con gái lên thành phố học, đi làm tháng năm triệu mà làm
+    bục mặt.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.33884297520661155
+  - - 0
+    - 0
+    - 0.1
+    - 0.48760330578512395
+  sfx: assets/sfx/sfx1.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c2.png
+  text: Ê đúng thật. Nhà cha tui trả lương làm ruộng một tháng hơn mười triệu, có
+    ngày nghỉ, có khi một tuần nghỉ ba bốn ngày. Tui đi làm hai mươi nghìn một giờ.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.25161290322580643
+  - - 0
+    - 0
+    - 0.1
+    - 0.3832258064516129
+  sfx: assets/sfx/sfx4.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c3.png
+  text: Nếu làm ở quán cà phê thì ít chỗ trên hai lăm nghìn lắm, trừ khi có kinh nghiệm
+    hoặc kiêm cả pha chế lẫn phục vụ, chứ không thì ngồi đấy mà mơ.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.29545454545454547
+  - - 0
+    - 0
+    - 0.1
+    - 0.45
+  sfx: assets/sfx/sfx1.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c4.png
+  text: Ờm, tao đi làm nhàn quá nên hai hai nghìn tao vẫn làm. Kiểu sáng đến quét
+    cửa hàng, thắp hương thần tài, bật máy, đợi khách nhắn thì rep. Nhàn thật nên
+    kệ.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.17180616740088106
+  - - 0
+    - 0
+    - 0.1
+    - 0.2616740088105727
+  - - 0.08
+    - 0.38
+    - 0.4
+    - 0.14
+  sfx: assets/sfx/sfx4.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c5.png
+  text: T làm hai sáu nghìn, mới được tăng vào tháng tư, mà t còn đòi đốt quán liên
+    tục. Sao mọi người làm được với mức lương dưới hoặc bằng hai mươi nghìn giỏi vậy.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3106060606060606
+  - - 0
+    - 0
+    - 0.1
+    - 0.44696969696969696
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c6.png
+  text: Trước t làm mười lăm nghìn một giờ. Có chỗ lương mười sáu nghìn, nhưng thử
+    việc năm mươi phần trăm là tám nghìn, còn bị trừ lương vì mất đồ và quán hỏng
+    cam.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.22
+  - - 0
+    - 0
+    - 0.1
+    - 0.38
+  sfx: assets/sfx/sfx1.mp3
+  sfx_at: end
+  fx:
+  - shake
+  - flash
+cta: Bạn nghĩ sao? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: 'Làm thêm bao nhiêu một giờ thì đáng? Bạn đang nhận bao nhiêu?
+
+  #docthread #threads #lamthem #sinhvien #luong
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook

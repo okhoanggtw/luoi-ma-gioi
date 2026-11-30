@@ -1,0 +1,27 @@
+# Quay màn hình theo đúng thứ tự các cảnh, lưu thành raw.mp4 trong thư mục này.
+# Tùy chọn mỗi cảnh: zoom: [x, y, rộng, cao] (tỉ lệ 0-1), clip: "00:05-00:12", keys: "Ctrl + E"
+code: 3
+title: Tách họ tên trong Excel bằng Ctrl + E
+headline: Tách 500 họ tên trong 1 giây
+hook: Năm trăm dòng họ tên, tách xong trong một giây.
+display_replace:
+  Năm trăm: '500'
+  một giây: 1 giây
+scenes:
+- text: Cột A là họ tên đầy đủ.
+- text: Ô B2, gõ tay họ của dòng đầu tiên.
+- text: Xuống ô dưới, bấm Control E. Excel tự hiểu quy luật và điền hết.
+  keys: Ctrl + E
+- text: Tách tên, ghép email, đổi định dạng số điện thoại đều được. Tính năng này tên là Flash Fill.
+cta: Thao tác Excel nhanh hơn với chuột không dây mình đang dùng, ở link bio, mã số 03.
+product_line: Chuột không dây
+caption: 'Mẹo Excel tiết kiệm cả buổi chiều 📊 Mã số 03 ở link bio (có link tiếp thị liên kết)
+
+  #excel #meoexcel #vanphong #sinhvien
+
+  '
+post_at: '2026-10-31 18:00'
+platforms:
+- TikTok
+- YouTube
+- Facebook

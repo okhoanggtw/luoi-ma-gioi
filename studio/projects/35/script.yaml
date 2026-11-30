@@ -1,0 +1,99 @@
+# Claude tự tìm trên Threads, đã duyệt chữ. Dựng: dung_video.bat 35
+mode: thread
+code: 35
+tone: funny
+title: Rủ nhau đi study date
+hook: Study date thật ra là đi học hay đi tám?
+hook_title: Study date hay tám date?!
+music: assets/music/andriih-funny-funny-music-613328.mp3
+hook_sfx: assets/sfx/sfx5.mp3
+scenes:
+- image: post.png
+  text: 'Thật ra có một fact rất phổ biến: mọi người hay rủ nhau đi work date, study
+    date, nhưng đó chỉ là cách gọi học thuật để hợp thức hóa việc hai người gặp mặt
+    với hai chiếc laptop, sổ tay, bút ghi chép. Sau đó ngồi tám cả buổi, và về nhà
+    với đống deadline còn y nguyên chưa làm gì.'
+  blur_top: 0
+  blur: []
+- image: c1.png
+  text: Bà nhầm. T hẹn bạn đi study date lần nào là học thật lần ấy, tại t tiếc tiền
+    nước nên phải học cho bõ. Còn hẹn bạn đi thư viện á, t có thể ngồi từ mười giờ
+    sáng tới mười giờ tối.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.1681578947368421
+  - - 0
+    - 0
+    - 0.1
+    - 0.3085087719298245
+  sfx: assets/sfx/shelvis_makes_games-sus-meme-sound-181271.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c2.png
+  text: Thực ra nếu deadline thực sự dí chết thì cũng có làm đó.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.36574074074074076
+  - - 0
+    - 0
+    - 0.1
+    - 0.5379629629629629
+  sfx: assets/sfx/sfx3.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c3.png
+  text: Chính xác. Mình đã đi đúng ba lần work date, cả ba lần đều nói chuyện tầm
+    hai tiếng rồi mới mở laptop ra. Hai cái laptop mở, nhưng bốn con mắt nhìn màn
+    hình nhau, không nhìn màn hình mình.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.2633333333333333
+  - - 0
+    - 0
+    - 0.1
+    - 0.3873333333333333
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c4.png
+  text: Hồi trước tui làm luận văn tốt nghiệp, rủ nhỏ bạn ra làm chung vì cùng thầy
+    hướng dẫn, và nguyên buổi câu chuyện là về ông bồ nó. Thực sự không làm được cái
+    gì luôn, được cái là vui. Kệ đi, vui trước, bài vở tính sau.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.12341201716738197
+  - - 0
+    - 0
+    - 0.1
+    - 0.22641630901287552
+  sfx: assets/sfx/sfx3.mp3
+  sfx_at: end
+  fx:
+  - shake
+  - flash
+cta: Bạn nghĩ sao? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: 'Study date của bạn là học thật hay tám thật?
+
+  #docthread #threads #sinhvien #studydate #deadline
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook

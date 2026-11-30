@@ -1,0 +1,233 @@
+# Video dài kể chuyện (ngang 16:9). Dựng bằng: python giaithich.py 20
+# Sửa nội dung ở đây là đủ. tien/ranh/hoc: chấm 1-5. Mỗi câu trong lines có đúng 1 dòng trong beats.
+# Các con số là ước lượng tham khảo, kiểm tra lại trước khi đăng.
+mode: explainer
+code: 20
+title: Tất cả cách kiếm tiền khi còn là sinh viên, và cái nào thật sự đáng làm
+music: assets/music/calm/fassounds-good-night-lofi-cozy-chill-music-160166.mp3
+music_volume: 0.035
+intro:
+  label: "Tất cả cách kiếm tiền khi còn là sinh viên"
+  title: "TẤT CẢ CÁCH KIẾM TIỀN KHI LÀ SINH VIÊN"
+  scene: wallet
+  lines:
+    - Cuối tháng, ví còn đúng ba mươi nghìn, còn chủ trọ thì nhắn tin thân mật hơn cả người yêu cũ.
+    - "Bạn lên mạng gõ: cách kiếm tiền cho sinh viên. Và internet trả lời: dễ thôi, chỉ cần có một tỷ để đầu tư."
+    - Người thì bảo đi gia sư, người bảo chạy xe, có anh còn rủ bạn làm giàu từ một cái điện thoại và một niềm tin.
+    - Vậy cái nào đáng làm, cái nào chỉ tốn tuổi trẻ, và cái nào sẽ lấy nốt ba mươi nghìn còn lại của bạn?
+    - Hôm nay, một con lười chưa từng chạy quá hai cây số sẽ chấm điểm tám cách kiếm tiền phổ biến nhất của sinh viên.
+    - "Mỗi cách có ba điểm: tiền, độ linh hoạt, và thứ bạn học được, ngoài việc học cách chịu đựng."
+  beats:
+    - {scene: true, expr: sad}
+    - {big: "Chỉ cần có 1 tỷ", expr: shock}
+    - {pop: ["Gia sư?", "Chạy xe?", "1 điện thoại", "1 niềm tin"], expr: think}
+    - {pop: ["Đáng làm?", "Tốn tuổi trẻ?", "Lừa đảo?"], expr: think}
+    - {big: "8 CÁCH PHỔ BIẾN", expr: happy}
+    - {pop: ["Tiền", "Linh hoạt", "Học được"], expr: cool}
+items:
+  - title: "Phục vụ quán, nhân viên bán hàng"
+    tien: 2
+    ranh: 2
+    hoc: 3
+    lines:
+      - "Cách đầu tiên, huyền thoại của mọi sinh viên: đi làm quán."
+      - Lương thường khoảng hai mươi lăm đến ba mươi lăm nghìn một giờ, tùy nơi.
+      - Tức là một ca bốn tiếng đổi được khoảng một cốc trà sữa cỡ lớn và ba bữa cơm sinh viên.
+      - Ưu điểm là dễ xin. Có tay, có chân, biết cười với khách là gần như đủ điều kiện.
+      - Rồi sẽ có vị khách gọi một ly trà đá, hỏi mật khẩu wifi, và ngồi từ sáng đến tối.
+      - Sau năm năm, bạn pha trà đào rất đẹp, còn hồ sơ xin việc thì vẫn y nguyên.
+    verdict: Tốt để có tiền ngay. Đừng làm quá lâu.
+    scene: cafe
+    outfit: apron
+    stamp: "TẠM ỔN"
+    beats:
+      - {scene: true, expr: happy}
+      - {big: "25-35k/giờ", expr: think}
+      - {pop: ["1 trà sữa", "3 bữa cơm"], expr: tired}
+      - {pop: ["Có tay", "Có chân", "Biết cười"], expr: happy}
+      - {pop: ["1 ly trà đá", "Xin wifi", "Ngồi cả ngày"], expr: shock}
+      - {score: true, expr: tired}
+  - title: "Gia sư"
+    tien: 4
+    ranh: 3
+    hoc: 3
+    lines:
+      - Cách thứ hai, gia sư, nghề duy nhất trả tiền để bạn ôn lại kiến thức đã quên từ lớp chín.
+      - Một buổi thường từ một trăm đến hai trăm nghìn, tùy môn và tùy khu vực.
+      - Tính ra, tiền một giờ có thể cao gấp ba lần đi làm quán, mà không ai bắt bạn lau bàn.
+      - "Cái khó là học sinh đầu tiên, và câu hỏi đáng sợ của phụ huynh: em có kinh nghiệm chưa?"
+      - Bí quyết là dạy thật tốt một bạn nhỏ. Phụ huynh kể cho nhau nghe còn hiệu quả hơn mọi quảng cáo.
+    verdict: Rất đáng làm nếu bạn giỏi một môn.
+    scene: classroom
+    outfit: teacher
+    stamp: "ĐÁNG LÀM"
+    beats:
+      - {scene: true, expr: think}
+      - {big: "100-200k/buổi", expr: cool}
+      - {big: "Gấp 3 lần làm quán", expr: shock}
+      - {pop: ["Em có kinh nghiệm chưa?"], expr: shock}
+      - {score: true, expr: happy}
+  - title: "Shipper, giao đồ ăn"
+    tien: 3
+    ranh: 5
+    hoc: 1
+    lines:
+      - Cách thứ ba, chạy xe giao hàng, công việc mà sếp của bạn là một cái ứng dụng.
+      - Thích thì chạy, mệt thì nghỉ, không ai chấm công, không ai bắt họp đầu tuần.
+      - Nghe rất tự do, cho đến khi bạn trừ tiền xăng, tiền hao xe, và tiền sửa cái xe đã chịu đựng bạn từ năm nhất.
+      - "Rồi đến hôm mưa to, đơn thì nhiều, còn khách nhắn: em ơi đến đâu rồi, canh nguội mất rồi."
+      - Số tiền còn lại thường thấp hơn bạn tưởng, và rủi ro trên đường là thật.
+    verdict: Linh hoạt, nhưng chỉ nên là giải pháp tạm.
+    scene: street
+    outfit: helmet
+    stamp: "TẠM THÔI"
+    beats:
+      - {scene: true, expr: happy}
+      - {pop: ["Thích thì chạy", "Mệt thì nghỉ", "Không họp"], expr: cool}
+      - {pop: ["- Tiền xăng", "- Hao xe", "- Sửa xe"], expr: sad}
+      - {pop: ["Mưa to", "Canh nguội rồi!"], expr: shock}
+      - {score: true, expr: tired}
+  - title: "Làm thuê online: viết bài, thiết kế, dựng video"
+    tien: 4
+    ranh: 5
+    hoc: 5
+    lines:
+      - Cách thứ tư, nhận việc online, như viết bài, thiết kế, dựng video.
+      - Trên mạng, hình ảnh của nghề này là ngồi quán đẹp, mở máy tính, trông rất thành đạt.
+      - "Thực tế tháng đầu, bạn gửi hai chục lời chào, và nhận lại đúng hai chữ: đã xem."
+      - "Rồi khách đầu tiên xuất hiện, với yêu cầu huyền thoại: làm cho sang vào em, nhưng ngân sách hơi ít."
+      - Nhưng mỗi việc làm xong lại là một món trong hồ sơ. Đến món thứ mười, bạn bắt đầu có quyền báo giá.
+      - Đây là cách hiếm hoi vừa có tiền, vừa học đúng thứ sau này đi làm cần.
+    verdict: Đáng làm nhất về lâu dài.
+    scene: desk
+    outfit: laptop
+    stamp: "ĐÁNG NHẤT"
+    beats:
+      - {scene: true, expr: think}
+      - {pop: ["Quán đẹp", "Máy tính", "Rất thành đạt"], expr: cool}
+      - {big: "Đã xem", expr: sad}
+      - {pop: ["Làm cho sang", "Ngân sách ít"], expr: shock}
+      - {pop: ["Hồ sơ +1", "Hồ sơ +2", "Hồ sơ +10"], expr: happy}
+      - {score: true, expr: cool}
+  - title: "Thực tập, cộng tác viên công ty"
+    tien: 2
+    ranh: 2
+    hoc: 5
+    lines:
+      - "Cách thứ năm, thực tập, nơi bạn học kỹ năng quan trọng nhất của người đi làm: dùng máy in."
+      - "Tiền thường không nhiều. Có nơi hỗ trợ vài triệu một tháng, có nơi trả bằng câu: em được học hỏi môi trường."
+      - Nghe hơi đau, nhưng bù lại bạn có kinh nghiệm thật, và một dòng rất đẹp trong hồ sơ.
+      - Bạn còn được thấy người lớn họp ba tiếng để chốt lại là tuần sau họp tiếp.
+      - Với sinh viên năm ba, năm tư, món này đáng giá hơn số tiền nhìn thấy, miễn là bạn được làm việc thật.
+    verdict: Lỗ tiền trước mắt, lãi về sau.
+    scene: office
+    outfit: tie
+    stamp: "LÃI VỀ SAU"
+    beats:
+      - {scene: true, expr: happy}
+      - {big: "Vài triệu/tháng", expr: sad}
+      - {pop: ["Kinh nghiệm thật", "Đẹp hồ sơ"], expr: happy}
+      - {big: "Họp 3 tiếng", expr: tired}
+      - {score: true, expr: cool}
+  - title: "Bán hàng online"
+    tien: 3
+    ranh: 4
+    hoc: 4
+    lines:
+      - Cách thứ sáu, bán hàng online. Ai cũng tin mình có khiếu kinh doanh, cho đến khi nhập về năm mươi cái ốp điện thoại.
+      - Phần khó nhất không phải là nhập hàng, mà là tìm ra người mua.
+      - Đơn đầu tiên là của mẹ. Đơn thứ hai là của bạn thân, và nó xin giảm giá.
+      - Số còn lại nằm dưới gầm giường, và trở thành di sản của bạn.
+      - Vì vậy, hãy bắt đầu thật nhỏ, bán đồ mình đã dùng, hoặc nhận đơn trước rồi mới nhập.
+    verdict: Tốt, nếu bắt đầu nhỏ và không ôm hàng.
+    scene: shop
+    outfit: parcel
+    stamp: "BẮT ĐẦU NHỎ"
+    beats:
+      - {big: "50 cái ốp điện thoại", expr: happy}
+      - {pop: ["Nhập hàng: dễ", "Tìm người mua: KHÓ"], expr: think}
+      - {pop: ["Đơn 1: Mẹ", "Đơn 2: Bạn thân", "Xin giảm giá"], expr: tired}
+      - {scene: true, expr: sad}
+      - {score: true, expr: think}
+  - title: "Làm nội dung, tiếp thị liên kết"
+    tien: 2
+    ranh: 5
+    hoc: 5
+    lines:
+      - Cách thứ bảy, làm video ngắn và tiếp thị liên kết. Vâng, chính là thứ con lười này đang làm.
+      - Mấy anh trên mạng hứa tháng đầu kiếm chục triệu, còn bản thân thì đang bán khóa học dạy kiếm chục triệu.
+      - Sự thật là phần lớn người mới gần như không có đồng nào trong vài tháng đầu.
+      - Có video làm cả ngày được đúng một lượt xem, và bạn nghi đó là mẹ mình.
+      - Rồi một video bất ngờ bùng lên, và bạn hiểu vì sao người ta không bỏ cuộc.
+      - Nếu kiên trì, bạn có một kênh của riêng mình, và học được cách làm người khác chịu dừng lại xem.
+    verdict: Chậm, nhưng là tài sản của bạn.
+    scene: phone
+    outfit: phone
+    stamp: "CHẬM MÀ CHẮC"
+    beats:
+      - {scene: true, expr: cool}
+      - {big: "Tháng đầu chục triệu?", expr: shock, sfx: shelvis_makes_games-sus-meme-sound-181271.mp3}
+      - {big: "Thật ra: gần 0đ", expr: sad}
+      - {big: "1 lượt xem", expr: tired}
+      - {pop: ["Bùng lên!", "Chưa bỏ cuộc"], expr: happy}
+      - {score: true, expr: cool}
+  - title: "Đầu tư, chứng khoán, tiền ảo"
+    tien: 1
+    ranh: 3
+    hoc: 2
+    lines:
+      - Cách thứ tám, đầu tư để làm giàu nhanh, và là cách con lười muốn bạn cẩn thận nhất.
+      - Bạn của bạn khoe lãi gấp đôi. Điều bạn ấy không khoe là những lần mất sạch.
+      - Với số vốn nhỏ của sinh viên, lãi được cũng chẳng bao nhiêu, nhưng mất thì mất cả tiền ăn.
+      - Tuyệt đối đừng vay tiền để đầu tư.
+      - Khi còn trẻ, khoản đầu tư có lãi nhất là kỹ năng của chính mình. Nghe như câu trong sách, nhưng mà đúng.
+    verdict: Không phải cách kiếm tiền cho sinh viên.
+    scene: market
+    outfit: chart
+    stamp: "TRÁNH"
+    beats:
+      - {scene: true, expr: shock}
+      - {pop: ["Khoe lãi gấp đôi", "Giấu lần mất sạch"], expr: think}
+      - {pop: ["Lãi chẳng bao nhiêu", "Mất cả tiền ăn"], expr: sad}
+      - {big: "ĐỪNG VAY ĐỂ ĐẦU TƯ!", expr: shock, shake: true}
+      - {score: true, expr: think}
+warning:
+  label: "Cẩn thận: việc nhẹ lương cao"
+  title: "CẨN THẬN: VIỆC NHẸ LƯƠNG CAO"
+  scene: scam
+  outfit: ""
+  lines:
+    - Trước khi kết thúc, con lười phải nghiêm túc đúng một lần.
+    - Nếu ai đó nhắn việc nhẹ, tại nhà, lương cao, không cần kinh nghiệm, thì thứ họ cần chính là ví của bạn.
+    - Ba dấu hiệu lừa đảo phổ biến nhất.
+    - Một, bắt đóng tiền cọc hoặc tiền đồng phục. Công ty thật trả lương cho bạn, không thu tiền của bạn.
+    - Hai, bắt nạp tiền làm nhiệm vụ, hứa hoàn gấp đôi. Lần đầu họ trả thật, để lần sau bạn nạp nhiều hơn.
+    - Ba, xin mượn căn cước hay tài khoản ngân hàng. Đây không phải cho mượn, mà là tự rước rắc rối về mình.
+    - Gặp một trong ba điều này, hãy chặn ngay và báo cho người thân biết.
+  beats:
+    - {scene: true, expr: think}
+    - {pop: ["Tại nhà", "Lương cao", "Không cần kinh nghiệm"], expr: shock}
+    - {big: "3 DẤU HIỆU LỪA ĐẢO", expr: shock, shake: true, sfx: shelvis_makes_games-sus-meme-sound-181271.mp3}
+    - {pop: ["1. Đóng tiền cọc", "Thu tiền = sai"], expr: sad}
+    - {pop: ["2. Nạp tiền làm nhiệm vụ", "Lần đầu trả thật"], expr: sad}
+    - {pop: ["3. Mượn căn cước", "Mượn tài khoản"], expr: shock}
+    - {big: "CHẶN NGAY!", expr: cool, shake: true}
+outro:
+  label: "Cái nào thật sự đáng làm?"
+  title: "CÁI NÀO THẬT SỰ ĐÁNG LÀM?"
+  scene: crossroad
+  lines:
+    - Vậy cuối cùng, con lười chọn gì?
+    - Cần tiền ngay tháng này, hãy đi làm quán hoặc nhận gia sư. Trả tiền trọ trước, mơ lớn sau.
+    - Muốn tốt cho năm năm sau, hãy làm online và đi thực tập.
+    - Đừng chỉ bán thời gian của mình. Hãy làm thứ khiến một giờ năm sau của bạn đắt hơn một giờ năm nay.
+    - Còn bạn đang làm thêm gì, và đã gặp vị khách nào huyền thoại nhất? Bình luận cho con lười đọc, rồi đăng ký kênh nhé.
+  beats:
+    - {scene: true, expr: think}
+    - {pop: ["Làm quán", "Gia sư", "Trả tiền trọ trước"], expr: happy}
+    - {pop: ["Làm online", "Thực tập"], expr: cool}
+    - {big: "Giờ năm sau đắt hơn", expr: cool}
+    - {pop: ["Bình luận", "Đăng ký kênh"], expr: happy}
+caption: |
+  Tất cả cách kiếm tiền khi còn là sinh viên, cái nào thật sự đáng làm? Các con số chỉ mang tính tham khảo.
+  #sinhvien #kiemtien #lamthem #viecphoibien

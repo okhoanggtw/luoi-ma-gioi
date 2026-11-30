@@ -1,0 +1,27 @@
+# Quay màn hình theo đúng thứ tự các cảnh, lưu thành raw.mp4 trong thư mục này.
+# Tùy chọn mỗi cảnh: zoom: [x, y, rộng, cao] (tỉ lệ 0-1), clip: "00:05-00:12", keys: "Ctrl + E"
+code: 1
+title: Tóm tắt tài liệu 50 trang bằng NotebookLM
+headline: Đọc 50 trang trong 2 phút
+hook: Tài liệu năm mươi trang, mai thi? Đọc trong hai phút thôi.
+display_replace:
+  năm mươi: '50'
+  hai phút: 2 phút
+scenes:
+- text: Vào NotebookLM của Google, miễn phí, đăng nhập bằng Gmail.
+- text: Tạo notebook mới, tải slide hoặc file PDF của thầy lên.
+- text: 'Gõ: tóm tắt mười ý chính, mỗi ý một câu. Mỗi ý có số trích dẫn, bấm vào là nhảy tới đoạn gốc.'
+- text: 'Thêm câu này: tạo mười câu trắc nghiệm ôn thi từ tài liệu. Thế là có đề ôn.'
+- text: Nó chỉ trả lời dựa trên tài liệu bạn đưa, nên ít bịa hơn chatbot thường.
+cta: Ngồi học lâu laptop nóng? Đế tản nhiệt mình dùng ở link bio, mã số 01.
+product_line: Đế tản nhiệt laptop
+caption: 'Đọc 50 trang trong 2 phút với AI miễn phí của Google 📚 Mã số 01 ở link bio (có link tiếp thị liên kết)
+
+  #notebooklm #meocongnghe #sinhvien #onthi #AI
+
+  '
+post_at: '2026-11-03 12:00'
+platforms:
+- TikTok
+- YouTube
+- Facebook

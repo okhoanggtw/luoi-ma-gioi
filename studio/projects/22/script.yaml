@@ -1,0 +1,232 @@
+# Video dài kể chuyện (ngang 16:9). Dựng bằng: python giaithich.py 22
+# Sửa nội dung ở đây là đủ. tien/ranh/hoc chính là 3 tiêu chí trong score_names, chấm 1-5.
+# Giá tiền là ước lượng tham khảo.
+mode: explainer
+code: 22
+title: Tất cả cách sống sót khi còn 50k đến cuối tháng
+music: assets/music/andriih-funny-funny-music-585934.mp3
+music_volume: 0.035
+score_names: ["No", "Rẻ", "Giữ mặt"]
+intro:
+  label: "Tất cả cách sống sót cuối tháng"
+  title: "TẤT CẢ CÁCH SỐNG SÓT CUỐI THÁNG"
+  scene: taped
+  lines:
+    - 'Ngày hai mươi, mở ví ra còn đúng năm mươi nghìn, trong đó có một tờ hai mươi nghìn rách phải dán băng dính.'
+    - 'Mười ngày nữa mới hết tháng. Tức là năm nghìn một ngày, đủ mua một cái nhìn thương hại của cô bán xôi.'
+    - 'Hỏi tiền đi đâu hết thì không ai biết. Đầu tháng bạn còn uống trà sữa full topping như con nhà đại gia.'
+    - 'Giờ thì mở app ngân hàng cũng phải nhắm một mắt.'
+    - 'Hôm nay, một con lười cả đời ăn lá cây, chi phí sinh hoạt gần bằng không, sẽ chấm điểm tám cách sống sót cuối tháng.'
+    - 'Ba tiêu chí: có no không, có rẻ không, và bước ra đường còn giữ được cái mặt hay không.'
+  beats:
+    - {scene: true, expr: sad}
+    - {big: "5 nghìn một ngày", expr: shock, shake: true}
+    - {pop: ["Tiền đi đâu?", "Trà sữa full topping"], expr: happy}
+    - {big: "App ngân hàng", expr: tired}
+    - {pop: ["Con lười ăn lá", "8 cách sống sót"], expr: cool}
+    - {pop: ["Có no không", "Có rẻ không", "Có giữ được mặt không"], expr: think}
+items:
+  - title: "Mì tôm"
+    tien: 3
+    ranh: 5
+    hoc: 3
+    lines:
+      - 'Cách đầu tiên, quốc lương của sinh viên: mì tôm.'
+      - 'Vài nghìn một gói, no được ba tiếng, ăn đến gói thứ chín thì ợ lên cũng ra mùi gói gia vị.'
+      - 'Bạn bắt đầu sáng tạo: mì nước, mì trộn, mì rang, mì bẻ vụn nhai khô như bim bim.'
+      - 'Bốn kiểu mì, một số phận.'
+      - 'Đập thêm quả trứng, thả mấy cọng rau muống, tự nhiên thấy mình là đầu bếp năm sao.'
+      - 'Nhưng ăn cả tháng thì người cũng mặn như mì. Cứu đói thì được, đừng biến nó thành lẽ sống.'
+    verdict: Cứu được đói, không cứu được đời.
+    scene: noodle
+    outfit: bowl
+    stamp: "CỨU ĐÓI"
+    beats:
+      - {scene: true, expr: happy}
+      - {big: "Gói thứ 9", expr: tired}
+      - {pop: ["Mì nước", "Mì trộn", "Mì rang", "Mì bẻ vụn"], expr: happy}
+      - {big: "4 kiểu, 1 số phận", expr: sad}
+      - {pop: ["Thêm trứng", "Thêm rau", "Đầu bếp 5 sao"], expr: cool}
+      - {score: true, expr: think}
+  - title: "Ăn ké bạn"
+    tien: 4
+    ranh: 5
+    hoc: 1
+    lines:
+      - 'Cách thứ hai, ăn ké: Bạn đang ăn à? Thôi tớ no rồi, cho tớ thử một miếng thôi.'
+      - 'Một miếng của bạn to bằng nửa hộp cơm, gắp với tốc độ của người vừa ra tù.'
+      - 'Tuần đầu bạn thân còn cười. Tuần thứ hai nó bắt đầu ăn trốn trong nhà vệ sinh.'
+      - 'Tuần thứ ba nó khóa cửa, tắt đèn, giả vờ đi vắng, mà tiếng nhai vẫn vọng ra.'
+      - 'Ăn ké một lần thì phải trả một lần, rửa bát cũng được, chứ mất bạn còn đắt hơn mất bữa cơm.'
+    verdict: Ăn ké thì phải biết trả.
+    scene: share
+    outfit: chopsticks
+    stamp: "MẤT BẠN"
+    beats:
+      - {scene: true, expr: cool}
+      - {big: "1 miếng = nửa hộp cơm", expr: happy}
+      - {pop: ["Tuần 1: còn cười", "Tuần 2: ăn trốn"], expr: shock}
+      - {big: "Tuần 3: tắt đèn", expr: think}
+      - {score: true, expr: sad}
+  - title: "Về quê thăm ông bà"
+    tien: 5
+    ranh: 3
+    hoc: 5
+    lines:
+      - 'Cách thứ ba, đột nhiên nhớ ông bà da diết đúng vào ngày hai mươi.'
+      - 'Cả năm không gọi, nay vác mặt về, ông bà cảm động, còn bạn thì liếc cái tủ lạnh.'
+      - 'Bữa cơm quê là nơi duy nhất trên đời bạn bị ép ăn: Ăn đi con, gầy như cái que.'
+      - 'Hôm quay lại thành phố, gạo, trứng, lạc, cá khô, chai nước mắm, lỉnh kỉnh như đi cứu trợ.'
+      - 'Nhưng nhớ tính tiền xe, nhà xa thì tiền vé đủ ăn nửa tháng rồi.'
+      - 'Và về thì ngồi nói chuyện với ông bà cho tử tế, đừng ăn xong cắm mặt vào điện thoại.'
+    verdict: No căng, miễn là đủ tiền xe.
+    scene: village
+    outfit: sack
+    stamp: "NHỚ QUÊ"
+    beats:
+      - {big: "Nhớ ông bà da diết", expr: happy}
+      - {scene: true, expr: think}
+      - {big: "Gầy như cái que", expr: happy}
+      - {pop: ["Gạo", "Trứng", "Lạc", "Cá khô"], expr: cool}
+      - {big: "Nhớ tính tiền xe", expr: think}
+      - {score: true, expr: happy}
+  - title: "Săn đồ ăn miễn phí"
+    tien: 3
+    ranh: 5
+    hoc: 2
+    lines:
+      - 'Cách thứ tư, săn đồ miễn phí: hội thảo, ngày hội việc làm, khai trương cửa hàng, chỗ nào có chữ tiệc nhẹ là có bạn.'
+      - 'Bạn ngồi nghe bốn tiếng về chuyển đổi số chỉ vì cái bánh bao cuối chương trình.'
+      - 'Quầy ăn thử ở siêu thị thì đi được hai vòng. Đến vòng thứ ba cô nhân viên đã nhìn bạn như người nhà.'
+      - 'Bạn đeo thẻ tên, gật gù, ghi chép, trong đầu chỉ nghĩ bao giờ thì mở hộp bánh.'
+      - 'Mà đôi khi đi vì cái bánh, về lại biết thêm được một chỗ làm thêm, thế là lãi to.'
+    verdict: Đi vì bánh, có khi về có việc.
+    scene: seminar
+    outfit: bun
+    stamp: "CÓ BÁNH"
+    beats:
+      - {scene: true, expr: happy}
+      - {big: "4 tiếng chuyển đổi số", expr: tired}
+      - {pop: ["Vòng 1", "Vòng 2", "Vòng 3: như người nhà"], expr: cool}
+      - {big: "Bao giờ mở hộp bánh?", expr: think}
+      - {score: true, expr: happy}
+  - title: "Góp gạo nấu chung"
+    tien: 4
+    ranh: 5
+    hoc: 5
+    lines:
+      - 'Cách thứ năm, góp gạo thổi cơm chung, chiêu cổ truyền chưa bao giờ lỗi thời.'
+      - 'Bốn đứa mỗi đứa góp mười lăm nghìn, tức là có sáu mươi nghìn, đủ cả bữa cho cả nhóm.'
+      - 'Đi chợ lúc chiều muộn, rau rẻ, đậu còn ế, cô bán hàng muốn về nhà còn hơn bạn.'
+      - 'Đậu sốt cà, trứng rán, rau muống luộc, nước luộc vắt chanh thành canh. Nhà hàng nhìn vào cũng phải chào thua.'
+      - 'Rủi ro duy nhất là cái chảo. Bao nhiêu tình anh em đã tan vỡ vì một cái chảo để qua đêm.'
+      - 'Chia lịch rửa bát, dán lên tường, coi nó như hiến pháp.'
+    verdict: Rẻ nhất, no nhất, đỡ cô đơn nhất.
+    scene: cook
+    outfit: pan
+    stamp: "ĐÁNG LÀM"
+    beats:
+      - {scene: true, expr: happy}
+      - {big: "15k x 4 = 60k", expr: cool}
+      - {pop: ["Chợ chiều", "Rau rẻ", "Đậu còn ế"], expr: happy}
+      - {big: "Đậu, trứng, rau muống", expr: happy}
+      - {pop: ["Rủi ro duy nhất", "Cái chảo"], expr: shock}
+      - {score: true, expr: cool}
+  - title: "Săn mã giảm giá"
+    tien: 2
+    ranh: 3
+    hoc: 4
+    lines:
+      - 'Cách thứ sáu, săn mã giảm giá, môn thể thao của người không có tiền.'
+      - 'Mười hai giờ đêm thức canh được cái mã giảm mười lăm nghìn cho đơn từ chín mươi chín nghìn. Bạn có năm mươi nghìn.'
+      - 'Nghĩa là để tiết kiệm mười lăm nghìn, bạn chỉ cần tiêu thêm một số tiền bạn không có.'
+      - 'Mã hết hạn, bạn thấy tiếc như vừa mất tiền, dù số tiền đó chưa từng tồn tại.'
+      - 'Mã chỉ dùng cho thứ đằng nào cũng phải mua. Còn lại thì xóa app đi cho đỡ ngứa tay.'
+    verdict: Không mua mới là rẻ nhất.
+    scene: coupon
+    outfit: coupon
+    stamp: "BẪY"
+    beats:
+      - {scene: true, expr: cool}
+      - {pop: ["Giảm 15k", "Đơn từ 99k"], expr: happy}
+      - {big: "Tiết kiệm 15k", expr: think}
+      - {pop: ["Mã hết hạn", "Tiếc đứt ruột"], expr: sad}
+      - {score: true, expr: think}
+  - title: "Thanh lý đồ cũ"
+    tien: 3
+    ranh: 5
+    hoc: 3
+    lines:
+      - 'Cách thứ bảy, thanh lý tài sản: mở tủ ra, bán hết những gì không ăn được.'
+      - 'Giáo trình năm nhất còn nguyên nilon, mới hơn cả lời hứa chăm học đầu kỳ.'
+      - 'Cái áo khoác mua hồi giảm giá, mặc đúng một lần để chụp ảnh.'
+      - 'Đăng lên nhóm mua bán của trường, có đứa trả ba mươi nghìn còn xin ship tận cửa.'
+      - 'Thế mà tiền tươi thóc thật, phòng lại rộng ra. Chỉ đừng bán laptop với xe, đó là cần câu cơm của bạn.'
+    verdict: Bán đồ thừa, đừng bán đồ cần.
+    scene: thrift
+    outfit: parcel
+    stamp: "THANH LÝ"
+    beats:
+      - {scene: true, expr: happy}
+      - {big: "Còn nguyên nilon", expr: cool}
+      - {pop: ["Áo mua hồi sale", "Mặc 1 lần"], expr: tired}
+      - {big: "Trả 30k", expr: shock}
+      - {score: true, expr: think}
+  - title: "Gọi về nhà"
+    tien: 5
+    ranh: 5
+    hoc: 2
+    lines:
+      - 'Cách cuối, khó nhất: nhấc máy gọi về nhà và nói thật là con hết tiền.'
+      - 'Bạn thuyết trình được trước cả lớp, mà câu này thì nghẹn ở cổ.'
+      - 'Mẹ hỏi: Ăn cơm chưa? Bạn bảo: Rồi mẹ ạ. Trong khi gói mì đang nở trong nồi.'
+      - 'Nhưng hóa ra bố mẹ thà chuyển cho bạn ít tiền, còn hơn để con nhịn đói mà không biết.'
+      - 'Không có ai để gọi thì nhiều trường có quỹ hỗ trợ sinh viên, ra hỏi phòng công tác sinh viên, không ai cười bạn đâu.'
+    verdict: Mặt mũi không ăn được.
+    scene: callmom
+    outfit: phone
+    stamp: "GỌI ĐI"
+    beats:
+      - {scene: true, expr: think}
+      - {big: "Con hết tiền", expr: sad}
+      - {pop: ["Ăn cơm chưa?", "Rồi mẹ ạ"], expr: sad}
+      - {big: "Bố mẹ muốn biết", expr: happy}
+      - {score: true, expr: cool}
+warning:
+  label: "Đoạn này không đùa"
+  title: "ĐOẠN NÀY KHÔNG ĐÙA"
+  scene: loan
+  lines:
+    - 'Dừng cười một chút, đoạn này không có gì buồn cười.'
+    - 'Hết tiền thì khổ vài ngày, nhưng có ba thứ khiến bạn khổ vài năm.'
+    - 'Một, app vay tiền online. Vay năm phút là có tiền, rồi cả danh bạ nhà bạn bị gọi đòi nợ.'
+    - 'Hai, tín dụng đen và bốc họ. Lãi chồng lãi, nhẹ thì mất tiền, nặng thì mất yên ổn.'
+    - 'Ba, lời rủ cho mượn căn cước hay tài khoản ngân hàng để lấy tiền công. Đó là tự đưa đầu vào rọ.'
+    - 'Thà ăn mì mười ngày còn hơn. Đói thật thì nói với người thân, bạn bè hoặc nhà trường, đừng chịu một mình.'
+  beats:
+    - {scene: true, expr: think}
+    - {big: "3 THỨ KHỔ VÀI NĂM", expr: shock, shake: true}
+    - {pop: ["1. App vay online", "Gọi cả danh bạ"], expr: sad}
+    - {pop: ["2. Tín dụng đen", "Lãi chồng lãi"], expr: sad}
+    - {pop: ["3. Mượn căn cước", "Mượn tài khoản"], expr: shock}
+    - {big: "ĐỪNG CHỊU MỘT MÌNH", expr: cool}
+outro:
+  label: "Rốt cuộc nên làm gì?"
+  title: "RỐT CUỘC NÊN LÀM GÌ?"
+  scene: feast
+  outfit: bowl
+  lines:
+    - 'Thế rốt cuộc con lười chốt gì?'
+    - 'Hết tiền rồi thì góp gạo nấu chung, rồi lôi đồ thừa ra bán.'
+    - 'Không trụ nổi nữa thì gọi về nhà, mặt mũi không ăn được đâu.'
+    - 'Còn tháng sau, đầu tháng bớt một cốc trà sữa, cuối tháng đỡ khổ một ngày. Câu này ai cũng biết mà chẳng ai làm.'
+    - 'Món cuối tháng đỉnh nhất của bạn là gì? Khai dưới bình luận cho con lười học lỏm, rồi đăng ký kênh nhé.'
+  beats:
+    - {scene: true, expr: think}
+    - {pop: ["Góp gạo nấu chung", "Bán đồ thừa"], expr: happy}
+    - {big: "Gọi về nhà", expr: cool}
+    - {pop: ["Bớt 1 cốc trà sữa", "Đỡ khổ 1 ngày"], expr: tired}
+    - {pop: ["Bình luận", "Đăng ký kênh"], expr: happy}
+caption: |
+  Tất cả cách sống sót khi còn 50k đến cuối tháng, cách nào đáng làm? Con lười chấm thử 8 cách. Giá tiền trong video chỉ mang tính tham khảo.
+  #sinhvien #cuoithang #tietkiem #doisinhvien

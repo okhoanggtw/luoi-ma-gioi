@@ -1,0 +1,82 @@
+# Tạo tự động từ C:\Users\4stuh\Desktop\thread\t4. Kiểm tra lại chữ (text:) rồi chạy: dung_video.bat 17
+mode: thread
+code: 17
+tone: funny
+title: Tips stalk đỉnh cao và cái kết
+hook: Xin những tips stalk đỉnh cao, và đây là cái kết.
+hook_title: Tips stalk đỉnh cao và cái kết?!
+music: assets/music/mfcc-funny-comedy-sneaky-music-620907.mp3
+hook_sfx: assets/sfx/sfx5.mp3
+scenes:
+- image: post.png
+  text: Xin những tips stalk đỉnh cao của mọi người ạ.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.553125
+  - - 0
+    - 0
+    - 0.1
+    - 0.6693749999999999
+- image: c1.png
+  text: Tớ stalk xong block.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.31
+  - - 0
+    - 0
+    - 0.12
+    - 0.5
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c2.png
+  text: Tôi thì không có tips gì cả. Nhưng mọi người hỏi có nên stalk hay không thì câu trả lời là rất nên nhé. Tối vẫn còn buồn, còn nhớ, còn khóc, mà stalk xong nín luôn. Thấy được những cái không nên thấy là tỉnh liền.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.2753623188405797
+  - - 0
+    - 0
+    - 0.1
+    - 0.3855072463768116
+  sfx: assets/sfx/sfx4.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c3.png
+  text: Tớ stalk công khai luôn. Có lần stalk nhiệt tình quá, lỡ bấm kết bạn người yêu cũ luôn. Và tớ đã nhục hết mười ngày sau đó.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.22847682119205298
+  - - 0
+    - 0
+    - 0.1
+    - 0.38741721854304634
+  sfx: assets/sfx/shelvis_makes_games-sus-meme-sound-181271.mp3
+  sfx_at: end
+  fx:
+  - shake
+  - flash
+cta: Còn bạn, đã bao giờ stalk xong rồi lỡ tay chưa? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: 'Tips stalk đỉnh cao và cái kết 😭 Bạn đã bao giờ lỡ tay chưa?
+
+  #docthread #stalk #nguoiyeucu #giaitri #sinhvien
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook

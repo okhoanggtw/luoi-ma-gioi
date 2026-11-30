@@ -1,0 +1,30 @@
+{
+  "code": "LMG-DEMO-01",
+  "title": "Mở vở, lại lướt?",
+  "topic": "Học tập",
+  "mode": "DEMO",
+  "reference": "https://www.threads.com/@meason.yhe/post/Dd29Va0GBQT",
+  "channel_suggestion": "YouTube Shorts",
+  "visual_source": "Đồ họa gốc tạo bằng Python cho bản demo",
+  "caption": "Khép vở, viết ba từ khóa còn nhớ, rồi mở lại xem mình quên gì. Bạn thử 3 phút với môn nào? #hoctap #sinhvien #luoimagioi",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 5,
+      "visual": "Vở mở, điện thoại sáng lên; hiện chữ Mở vở, lại lướt?",
+      "voice": "Mở vở, lại lướt? Thử cách này trong ba phút."
+    },
+    {
+      "start": 5,
+      "end": 14,
+      "visual": "Hẹn giờ 03:00, úp điện thoại và viết ba từ khóa ra giấy",
+      "voice": "Hẹn giờ ba phút. Úp điện thoại xuống, khép vở lại và viết ba từ khóa bạn còn nhớ."
+    },
+    {
+      "start": 14,
+      "end": 25,
+      "visual": "Mở vở đối chiếu và khoanh một chỗ còn quên",
+      "voice": "Mở vở kiểm tra xem mình quên chỗ nào. Khoanh lại để biết cần ôn gì tiếp. Tối nay bạn thử với môn nào?"
+    }
+  ]
+}

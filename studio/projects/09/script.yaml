@@ -1,0 +1,34 @@
+# Quay màn hình theo đúng thứ tự các cảnh, lưu thành raw.mp4 trong thư mục này.
+# Video quay bằng điện thoại (dọc) nên default_zoom = toàn khung.
+# Tùy chọn mỗi cảnh: zoom: [x, y, rộng, cao] (tỉ lệ 0-1), clip: "00:05-00:12", keys: "Ctrl + E"
+code: 9
+title: Setup chống mỏi cổ khi học online
+headline: Hết mỏi cổ khi học online
+hook: Học online xong mỏi cổ? Lỗi nằm ở cái laptop.
+default_zoom:
+- 0
+- 0
+- 1
+- 1
+display_replace:
+  hai mươi, hai mươi, hai mươi: 20-20-20
+  hai mươi phút: 20 phút
+  sáu mét: 6 mét
+  hai mươi giây: 20 giây
+scenes:
+- text: Nhìn xuống màn hình thấp là cổ phải cúi suốt buổi.
+- text: Nâng màn hình sao cho mép trên ngang hoặc hơi thấp hơn tầm mắt, cách khoảng một sải tay.
+- text: Laptop cao lên thì cần bàn phím rời, khuỷu tay khoảng chín mươi độ.
+- text: 'Quy tắc hai mươi, hai mươi, hai mươi: cứ hai mươi phút nhìn xa khoảng sáu mét trong hai mươi giây.'
+cta: Đế laptop và kê tay chuột trong video ở link bio, mã số 09.
+product_line: Đế laptop, kê tay chuột
+caption: '3 thay đổi nhỏ để ngồi học cả ngày không mỏi 🧍 Mã số 09 ở link bio (có link tiếp thị liên kết)
+
+  #gochoctap #setup #hoconline #sinhvien
+
+  '
+post_at: '2026-11-01 12:00'
+platforms:
+- TikTok
+- YouTube
+- Facebook

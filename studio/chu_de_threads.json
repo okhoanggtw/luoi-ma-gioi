@@ -1,0 +1,41 @@
+{
+  "yeu-duong": {
+    "ten": "Yêu đương",
+    "tu_khoa": ["yêu đương", "tình yêu sinh viên", "hẹn hò"],
+    "kich_ban": {
+      "tieu_de": "Buổi hẹn đầu mà cả hai đều ngại nói",
+      "canh": [
+        ["0–5 giây", "Đặt hai cốc nước, quay từ phía mình.", "Buổi hẹn đầu im đến mức mình nghe rõ tiếng đá tan."],
+        ["5–15 giây", "Viết một câu hỏi vào sổ.", "Mình hỏi: gần đây có chuyện nhỏ nào làm bạn vui không? Tự nhiên cả hai có chuyện để kể."],
+        ["15–25 giây", "Gạch dưới câu hỏi và quay cảnh dọn bàn.", "Lần sau gặp người mới, mình sẽ hỏi một câu dễ trả lời. Bạn hay mở đầu bằng câu gì?"]
+      ],
+      "caption": "Một câu hỏi cứu buổi hẹn đầu. Bạn sẽ hỏi gì?"
+    }
+  },
+  "hoc-tap": {
+    "ten": "Học tập",
+    "tu_khoa": ["study vlog", "ôn thi", "học tập"],
+    "kich_ban": {
+      "tieu_de": "Bắt đầu ôn bài khi chỉ có 25 phút",
+      "canh": [
+        ["0–5 giây", "Đặt sách lên bàn và viết một câu hỏi.", "Còn 25 phút, mình chọn một câu phải trả lời được."],
+        ["5–15 giây", "Đặt hẹn giờ rồi giải một ví dụ trong vở.", "Mình làm một ví dụ trước để thấy đúng chỗ đang vướng."],
+        ["15–25 giây", "Khoanh lỗi và ghi việc cần làm tiếp.", "Hết giờ, mình ghi lại một lỗi và việc cần làm ở lượt sau. Bạn thường bắt đầu từ đâu?"]
+      ],
+      "caption": "Một phiên 25 phút bắt đầu với một câu hỏi."
+    }
+  },
+  "doi-song-sinh-vien": {
+    "ten": "Đời sống sinh viên",
+    "tu_khoa": ["đời sống sinh viên", "đi làm thêm", "vlog sinh viên"],
+    "kich_ban": {
+      "tieu_de": "Một ngày vừa đi học vừa đi làm thêm",
+      "canh": [
+        ["0–5 giây", "Quay ba lô cạnh lịch học và lịch làm.", "Vừa ra khỏi lớp là phải chạy qua chỗ làm. Lịch hôm nay có đúng 20 phút trống."],
+        ["5–15 giây", "Soạn nước, đồ ăn và giấy ghi việc cần làm.", "Mình chuẩn bị đồ từ tối trước. Đến lúc tan học chỉ việc lấy túi rồi đi."],
+        ["15–25 giây", "Gạch việc đã xong trên lịch của mình.", "Lịch vẫn bận, nhưng mình có đủ 20 phút để ăn. Bạn sắp lịch học và làm thêm thế nào?"]
+      ],
+      "caption": "20 phút giữa hai ca là đủ để mình nghỉ và ăn."
+    }
+  }
+}

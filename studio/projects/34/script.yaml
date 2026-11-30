@@ -1,0 +1,97 @@
+# Claude tự tìm trên Threads, đã duyệt chữ. Dựng: dung_video.bat 34
+mode: thread
+code: 34
+tone: funny
+title: Anh trai IT bị dí deadline
+hook: Anh trai IT bị dí deadline thì biến mất bao lâu?
+hook_title: IT bận đến mức nào?!
+music: assets/music/andriih-funny-funny-music-613328.mp3
+hook_sfx: assets/sfx/sfx5.mp3
+scenes:
+- image: post.png
+  text: 'Hỡi các anh trai làm IT, cho em hỏi thật: khi bị dí deadline thì các anh
+    đến mức vừa nhắn một phút trước, một phút sau liền biến mất tới tận mười lăm tiếng
+    mới rep tin nhắn ạ?'
+  blur_top: 0
+  blur: []
+- image: c1.png
+  text: Thật ra là ảnh rep story mình, kêu mình ngủ đi. Mình rep ngay, và ảnh tới
+    năm giờ chiều hôm sau mới rep lại mình mọi người ạ.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.4496124031007752
+  - - 0
+    - 0
+    - 0.1
+    - 0.593798449612403
+  sfx: assets/sfx/shelvis_makes_games-sus-meme-sound-181271.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c2.png
+  text: Mười lăm tiếng thì t nghĩ không phải bận nha. Bạn cũ t quen cũng là IT, bận
+    điên, đi chơi với t vẫn mang laptop đi làm việc. Nói chung muốn thì người ta sẽ
+    tìm cách thôi.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.24576923076923077
+  - - 0
+    - 0
+    - 0.1
+    - 0.45089743589743586
+  sfx: assets/sfx/sfx3.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c3.png
+  text: 'Để nữ làm IT trả lời cho bạn: bạn nam đó không quan tâm gì bạn nha. Thời
+    điểm mình bận nhất, phải OT, thì mình cũng có thời gian nghỉ ngơi, lướt điện thoại,
+    và vẫn trả lời chồng mình như bình thường, chỉ là không liên tục được thôi.'
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.22807017543859648
+  - - 0
+    - 0
+    - 0.1
+    - 0.34035087719298246
+  sfx: assets/sfx/shelvis_makes_games-sus-meme-sound-181271.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c4.png
+  text: Một năm nha. Bộ ông viết code trong tù hả.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.6625615763546798
+  - - 0
+    - 0
+    - 0.1
+    - 0.7541871921182266
+  sfx: assets/sfx/sfx1.mp3
+  sfx_at: end
+  fx:
+  - shake
+  - flash
+cta: Bạn nghĩ sao? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: 'Bận đến mấy thì cũng có 1 phút để rep tin nhắn, đúng không?
+
+  #docthread #threads #it #nhantin #fyp
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook

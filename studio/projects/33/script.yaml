@@ -1,0 +1,113 @@
+# Claude tự tìm trên Threads, đã duyệt chữ. Dựng: dung_video.bat 33
+mode: thread
+code: 33
+tone: funny
+title: Lớp ồn mà thầy cô hiền
+hook: Thầy cô hiền giảng bài mà cả lớp ồn, bạn làm gì?
+hook_title: Lớp ồn, thầy cô hiền?!
+music: assets/music/andriih-funny-funny-music-613328.mp3
+hook_sfx: assets/sfx/sfx5.mp3
+scenes:
+- image: post.png
+  text: Khi giáo viên hiền lành, nhiệt tình giảng bài mà cả lớp ồn, thì mình là người
+    nên im lặng.
+  blur_top: 0
+  blur: []
+- image: c1.png
+  text: Và những môn lớp ồn đó có thể không phải môn chính, môn thi, nên nhiều bạn
+    không chú ý. Tui sẽ là người giơ tay phát biểu quài quài.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3023255813953488
+  - - 0
+    - 0
+    - 0.1
+    - 0.45116279069767445
+  sfx: assets/sfx/shelvis_makes_games-sus-meme-sound-181271.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c2.png
+  text: Nếu bạn là người nghe giảng trong khi lớp ồn, thì bạn sẽ được giảng viên để
+    ý, và giảng bài sẽ nhìn mặt bạn nhiều hơn. Chính xác, và tui cũng nhìn giáo viên
+    luôn, còn gật đầu theo.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.15330188679245282
+  - - 0
+    - 0
+    - 0.1
+    - 0.2665094339622642
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c3.png
+  text: Thật sự, mình rất quý những bạn như thế, cho điểm cũng sẽ nới lỏng chút, như
+    thấy ánh sáng giữa tăm tối vậy.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3076923076923077
+  - - 0
+    - 0
+    - 0.1
+    - 0.5025641025641026
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c4.png
+  text: Vì thầy cô ấy xứng đáng. Lâu lâu giơ tay đặt câu hỏi, eye contact và cười
+    hùa khi họ thả joke, nói đệm khi họ ngắt câu. Nhờ vậy mà học tập trung hẳn.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.19169999999999998
+  - - 0
+    - 0
+    - 0.1
+    - 0.35169999999999996
+  sfx: assets/sfx/sfx3.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c5.png
+  text: Sẽ là đứa duy nhất giơ tay phát biểu, và cuối kỳ cô không cần gọi mình lấy
+    điểm vội nữa, khỏe. Một tiết t phát biểu tới nỗi cô kêu tên quài.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.14285714285714285
+  - - 0
+    - 0
+    - 0.1
+    - 0.25
+  sfx: assets/sfx/sfx4.mp3
+  sfx_at: end
+  fx:
+  - shake
+  - flash
+cta: Bạn nghĩ sao? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: 'Bạn có phải đứa duy nhất gật đầu khi thầy cô giảng không?
+
+  #docthread #threads #sinhvien #thayco #fyp
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook

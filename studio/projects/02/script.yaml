@@ -1,0 +1,36 @@
+# Quay màn hình theo đúng thứ tự các cảnh, lưu thành raw.mp4 trong thư mục này.
+# Tùy chọn mỗi cảnh: zoom: [x, y, rộng, cao] (tỉ lệ 0-1), clip: "00:05-00:12", keys: "Ctrl + E"
+code: 2
+title: 5 phím tắt Windows tiết kiệm thời gian
+headline: 5 phím tắt Windows nên biết
+hook: Phím tắt số một dùng xong là không quay lại được.
+display_replace:
+  số một: số 1
+  Windows V: Win + V
+  Windows Shift S: Win + Shift + S
+  Control Shift T: Ctrl + Shift + T
+  Windows Control D: Win + Ctrl + D
+  Windows chấm: Win + .
+scenes:
+- text: 'Windows V: xem lại những thứ vừa copy. Lần đầu nhớ bấm bật.'
+  keys: Win + V
+- text: 'Windows Shift S: chụp đúng một vùng màn hình, dán thẳng vào Zalo, Word.'
+  keys: Win + Shift + S
+- text: Lỡ đóng tab? Control Shift T mở lại ngay.
+  keys: Ctrl + Shift + T
+- text: 'Windows Control D: tạo màn hình ảo mới, một bên học, một bên giải trí.'
+  keys: Win + Ctrl + D
+- text: 'Windows chấm: chèn emoji ở bất cứ đâu.'
+  keys: Win + .
+cta: Gõ phím tắt sướng hơn với bàn phím không dây này, mã số 02 ở link bio.
+product_line: Bàn phím không dây
+caption: '5 phím tắt Windows ai cũng nên biết ⌨️ Mã số 02 ở link bio (có link tiếp thị liên kết)
+
+  #phimtat #windows #meocongnghe #sinhvien
+
+  '
+post_at: '2026-10-30 20:00'
+platforms:
+- TikTok
+- YouTube
+- Facebook

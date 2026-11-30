@@ -1,0 +1,31 @@
+# Quay màn hình theo đúng thứ tự các cảnh, lưu thành raw.mp4 trong thư mục này.
+# Video quay bằng điện thoại (dọc) nên default_zoom = toàn khung.
+# Tùy chọn mỗi cảnh: zoom: [x, y, rộng, cao] (tỉ lệ 0-1), clip: "00:05-00:12", keys: "Ctrl + E"
+code: 7
+title: Luyện nói tiếng Anh với AI miễn phí
+headline: Gia sư tiếng Anh 0 đồng
+hook: Luyện nói tiếng Anh một kèm một mỗi ngày mà không tốn đồng nào?
+default_zoom:
+- 0
+- 0
+- 1
+- 1
+display_replace:
+  một kèm một: 1 kèm 1
+scenes:
+- text: Mở app ChatGPT hoặc Gemini, bật chế độ nói chuyện bằng giọng.
+- text: 'Nói: bạn là người phỏng vấn tiếng Anh, hỏi tôi từng câu, sau mỗi câu sửa lỗi và gợi ý cách nói tự nhiên hơn.'
+- text: Nó hỏi, mình trả lời, nó sửa ngay.
+- text: Mỗi ngày mười phút trước khi ngủ là đủ thấy khác.
+cta: Tai nghe có mic lọc ồn mình dùng để luyện ở link bio, mã số 07.
+product_line: Tai nghe có mic
+caption: 'Gia sư tiếng Anh miễn phí 24/7 🎧 Mã số 07 ở link bio (có link tiếp thị liên kết)
+
+  #tienganh #speaking #hoctienganh #AI #sinhvien
+
+  '
+post_at: '2026-11-07 20:00'
+platforms:
+- TikTok
+- YouTube
+- Facebook

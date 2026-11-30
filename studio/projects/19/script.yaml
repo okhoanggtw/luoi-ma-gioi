@@ -1,0 +1,98 @@
+# Tạo tự động từ C:\Users\4stuh\Desktop\thread\t5. Kiểm tra lại chữ (text:) rồi chạy: dung_video.bat 19
+mode: thread
+code: 19
+tone: calm
+title: Ra trường thất nghiệp, bạn không một mình
+hook: Ra trường hai tháng vẫn chưa có việc, bạn có đang thấy mình vô dụng không?
+hook_title: Ra trường rồi mà vẫn thất nghiệp?
+music: assets/music/andriih-funny-funny-music-613328.mp3
+hook_sfx: assets/sfx/sfx5.mp3
+scenes:
+- image: post.png
+  text: Tui là lứa 2k4, mới trải qua cảm giác mông lung sau khi ra trường của tuổi 22. Ngày nào tui cũng nằm ở trọ rải CV, đi phỏng vấn rồi nằm đợi. Chờ hoài cũng hai tháng, thấy bản thân vô dụng. Tiền tiết kiệm sài hết sạch, không dám xin ba mẹ vì sợ ba mẹ lo.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.265
+  - - 0
+    - 0
+    - 0.075
+    - 0.29
+- image: c1.png
+  text: Tôi cũng thế. Ra trường đầu năm, đi làm như vô hồn, xong nghỉ, stress, mông lung không biết đi hướng nào. Thất nghiệp cỡ ba bốn tháng.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.4277456647398844
+  - - 0
+    - 0
+    - 0.1
+    - 0.5526011560693641
+  sfx: assets/sfx/sfx1.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c2.png
+  text: Tầm tuổi này anh em mình đang cùi bắp mà bro. Cố mà trau dồi học hỏi đi, chứ stress cũng không thay đổi được gì. Tích cực lên.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.40372670807453415
+  - - 0
+    - 0
+    - 0.1
+    - 0.537888198757764
+  sfx: assets/sfx/shelvis_makes_games-sus-meme-sound-181271.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c3.png
+  text: Hai tháng tìm việc chưa có kết quả không có nghĩa là bạn vô dụng hay kém cỏi đâu. Mong bạn sớm tìm được công việc phù hợp. Nhớ chăm sóc bản thân trong lúc chờ đợi nữa nha.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.24271844660194175
+  - - 0
+    - 0
+    - 0.1
+    - 0.34757281553398056
+  sfx: assets/sfx/sfx1.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c4.png
+  text: Tui thất nghiệp bốn tháng, stress cực kì luôn á. Bây giờ tui cũng tìm được việc, dù không như mong muốn. Bạn cũng cố gắng nha, đừng có nản. Mới ra trường ít ai ổn định, mà tui tin là tụi mình sau này sẽ tốt hơn.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.2857142857142857
+  - - 0
+    - 0
+    - 0.1
+    - 0.3836734693877551
+  sfx: assets/sfx/shelvis_makes_games-sus-meme-sound-181271.mp3
+  sfx_at: end
+  fx:
+  - shake
+  - flash
+cta: Nếu bạn cũng đang ở giai đoạn này, bạn không một mình đâu. Bình luận cho mọi người biết bạn đang thế nào nhé, và follow để xem tiếp.
+follow_text: Follow để xem tiếp
+caption: 'Ra trường mà chưa có việc, bạn không một mình đâu 🫂 Bạn đang ở giai đoạn nào rồi?
+
+  #docthread #thatnghiep #sinhvien #moiratruong #2k4
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook

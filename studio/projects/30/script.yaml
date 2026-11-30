@@ -1,0 +1,116 @@
+# Claude tự tìm trên Threads, đã duyệt chữ. Dựng: dung_video.bat 30
+mode: thread
+code: 30
+tone: funny
+title: Góc khuất các ngành nghề
+hook: Góc khuất của ngành bạn đang học là gì?
+hook_title: Góc khuất ngành nghề?!
+music: assets/music/andriih-funny-funny-music-613328.mp3
+hook_sfx: assets/sfx/sfx5.mp3
+scenes:
+- image: post.png
+  text: 'Topic: góc khuất của tất cả các ngành nghề mà bạn đang định theo và đang
+    làm.'
+  blur_top: 0
+  blur: []
+- image: c1.png
+  text: 'Tưởng làm bác sĩ lương cao, nhưng thật ra phải cày sáu năm trong trường Y:
+    thi chạy trạm, vấn đáp, thời khoá biểu dày đặc, đi trực ở bệnh viện, bị mấy anh
+    chị nội trú sai vặt, sáng đi lâm sàng chiều học lý thuyết, viết bệnh án đến gãy
+    tay, ôn thi sấp mặt, học phí cao. Đấy là chưa kể ra trường phải đi thực hành thêm
+    mười hai đến mười tám tháng.'
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.16517857142857142
+  - - 0
+    - 0
+    - 0.1
+    - 0.2616071428571428
+  sfx: assets/sfx/shelvis_makes_games-sus-meme-sound-181271.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c2.png
+  text: 'Đi dạy gia sư vẽ: con người ta không có năng khiếu, không chịu học, nhưng
+    phụ huynh đổ tội mình không biết vẽ. Chuyên viên workshop: vốn chỉ vài chục nghìn,
+    khách đến làm thì giá lời gấp năm bảy lần. Làm ốp điện thoại ở workshop hai trăm
+    nghìn, đặt Shopee chỉ ba mươi nghìn. Designer: nể mấy ông lấy file Canva có sẵn
+    làm menu, poster cho khách mà lấy gần triệu tiền công.'
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.15555555555555556
+  - - 0
+    - 0
+    - 0.1
+    - 0.26755555555555555
+  sfx: assets/sfx/sfx3.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c3.png
+  text: Designer làm cho người quen, không dám lấy giá cao mà chất lượng phải xịn.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.41836734693877553
+  - - 0
+    - 0
+    - 0.1
+    - 0.6020408163265306
+  sfx: assets/sfx/shelvis_makes_games-sus-meme-sound-181271.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c4.png
+  text: Sợ gì cũng không sợ bằng mất lòng ha bạn.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3979591836734694
+  - - 0
+    - 0
+    - 0.1
+    - 0.5938775510204082
+  sfx: assets/sfx/sfx1.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c5.png
+  text: 'Mình vô công rồi nghề, ăn bám bố mẹ. Ưu điểm: nhàn thân. Nhược điểm: điếc
+    lỗ tai, chai mặt.'
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3900709219858156
+  - - 0
+    - 0
+    - 0.1
+    - 0.5347517730496454
+  sfx: assets/sfx/shelvis_makes_games-sus-meme-sound-181271.mp3
+  sfx_at: end
+  fx:
+  - shake
+  - flash
+cta: Bạn nghĩ sao? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: 'Ngành nào cũng có góc khuất. Ngành của bạn là gì?
+
+  #docthread #threads #nganhnghe #sinhvien #dilam
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook

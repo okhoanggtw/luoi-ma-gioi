@@ -1,0 +1,158 @@
+# Tạo tự động từ t7, đã duyệt chữ. Dựng: dung_video.bat 24
+mode: thread
+code: 24
+tone: funny
+title: Sinh viên năm nhất nên làm gì
+hook: Sinh viên năm nhất nên làm gì để không sống như hạt cơm nguội?
+hook_title: Năm nhất nên làm gì?!
+music: assets/music/andriih-funny-funny-music-585934.mp3
+hook_sfx: assets/sfx/sfx5.mp3
+scenes:
+- image: post.png
+  text: Sinh viên năm nhất thì nên làm những gì để sống một cách ý nghĩa được vậy
+    mọi người? Chứ mỗi ngày của t, trừ lúc thi ra, thì chỉ có ăn, ngủ với đi chơi
+    thôi. T không thể sống như một hạt cơm nguội như vậy được.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3333333333333333
+  - - 0
+    - 0
+    - 0.1
+    - 0.4540880503144654
+- image: c1.png
+  text: Theo tao là lên Vietnamworks hay TopCV mà đọc JD của các vị trí trong ngành
+    mình học. Đọc xong tự khắc thấy nên làm gì. Tao nghĩ tao sẽ thấy nghiệp mất.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.21477272727272725
+  - - 0
+    - 0
+    - 0.1
+    - 0.3511363636363636
+  sfx: assets/sfx/sfx4.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c2.png
+  text: Và sau đó thì sẽ stress vì cái gì mình cũng cần học.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3103448275862069
+  - - 0
+    - 0
+    - 0.1
+    - 0.5310344827586208
+  sfx: assets/sfx/shelvis_makes_games-sus-meme-sound-181271.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c3.png
+  text: 'Một, học thêm ngôn ngữ mới, hoặc ôn thi lấy bằng tiếng Anh đầu ra. Hai, đi
+    làm thêm chơi cho biết, nào thấy chán thì nghỉ, vừa có tiền vừa tốn sức vừa được
+    nghe chửi. Ba, đi tập gym, yoga hay mấy môn thể thao rèn luyện sức khỏe. Bốn,
+    tham gia các cuộc thi của khoa, trường, lấy chứng nhận, cày điểm rèn luyện. Năm,
+    tìm kiếm sở thích, nuôi dưỡng nó: vẽ, đan len, edit, chụp ảnh.'
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.11861924686192468
+  - - 0
+    - 0
+    - 0.1
+    - 0.19895397489539748
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c4.png
+  text: Đặc biệt recommend nên yêu đương vô, yêu vô là thấy cuộc đời bận rộn liền,
+    khóc thôi là cả ngày hai bốn tiếng không thấy đủ luôn.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.25
+  - - 0
+    - 0
+    - 0.1
+    - 0.4166666666666667
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c5.png
+  text: Cá nhân t lại thấy đại học khá tẻ nhạt, giáo viên hay bạn bè cũng không được
+    gần gũi như hồi cấp ba, nên t dành bốn năm sinh viên chỉ để tập trung học và đi
+    làm, vừa kiếm tiền vừa lấy kinh nghiệm. May mắn chưa ra trường đã được offer công
+    việc với mức lương khá ổn.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.1852941176470588
+  - - 0
+    - 0
+    - 0.1
+    - 0.342156862745098
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c6.png
+  text: Chơi TFT với t không, ý nghĩa lắm.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3185393258426966
+  - - 0
+    - 0
+    - 0.1
+    - 0.5342696629213483
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c7.png
+  text: M đừng có mà gạ gẫm t, t chơi thật á.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.31124999999999997
+  - - 0
+    - 0
+    - 0.1
+    - 0.5541071428571429
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+  - flash
+cta: Bạn nghĩ sao? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: 'Sinh viên năm nhất nên làm gì để không sống như hạt cơm nguội? Bạn chọn
+  cách nào?
+
+  #docthread #threads #sinhvien #sinhviennamnhat #fyp
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook

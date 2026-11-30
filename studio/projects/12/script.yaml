@@ -1,0 +1,43 @@
+# Đọc Thread: lương 10 triệu có nên khởi nghiệp. Bình luận xếp từ nhẹ -> twist "vừa phá sản xong" ở cuối.
+mode: thread
+code: 12
+title: Lương 10 triệu có nên khởi nghiệp
+hook: Lương mười triệu không dư đồng nào, có nên nghỉ việc đi khởi nghiệp?
+hook_title: Lương 10 triệu có nên khởi nghiệp?!
+music: assets/music/tatamusic-funny-funny-music-595118.mp3
+hook_sfx: assets/sfx/sfx5.mp3
+scenes:
+  - image: post.png
+    text: Mọi người ơi, vốn ít thì nên khởi nghiệp gì ạ? Đi làm văn phòng lương có mười triệu, không có dư bao nhiêu hết.
+    blur: [[0, 0.1, 0.37, 0.32]]
+  - image: c1.png
+    text: Nên đi làm tiếp bạn ạ. Khởi nghiệp nghèo lắm. Hoặc vừa làm công việc chính, vừa làm cộng tác viên của mấy shop ấy.
+    blur: [[0, 0.08, 0.11, 0.4], [0.11, 0.08, 0.22, 0.26]]
+    sfx: assets/sfx/sfx3.mp3
+    sfx_at: end
+    fx: [shake]
+  - image: c2.png
+    text: Bà giữ nguyên là còn mười triệu. Bà khởi nghiệp có khi còn nợ thêm á.
+    blur: [[0, 0.1, 0.11, 0.48], [0.11, 0.1, 0.3, 0.27]]
+    sfx: assets/sfx/sfx2.mp3
+    sfx_at: end
+    fx: [shake]
+  - image: c3.png
+    text: Mười triệu thì xài ba triệu thôi, còn nhiêu xin nhà.
+    blur: [[0.03, 0.19, 0.09, 0.36], [0.11, 0.2, 0.28, 0.2]]
+    sfx: assets/sfx/sfx4.mp3
+    sfx_at: end
+    fx: [shake]
+  - image: c4.png
+    text: 'Gửi tiết kiệm ngân hàng đi bạn, hết thời phi thương bất phú rồi. Bây giờ buôn bán thì gọi là nhỏ lẻ, không đăng kí kinh doanh, không địa điểm, bán ngày được ngày không thôi. Tôi vừa phá sản xong.'
+    blur: [[0, 0.08, 0.11, 0.33], [0.1, 0.06, 0.28, 0.26], [0, 0.88, 0.3, 0.12]]
+    sfx: assets/sfx/sfx1.mp3
+    sfx_at: end
+    fx: [shake, flash]
+cta: Lương mười triệu thì bạn sẽ làm gì? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: |
+  Lương 10 triệu không dư đồng nào thì có nên khởi nghiệp? 😭 Bạn chọn cách nào?
+  #docthread #khoinghiep #luong10trieu #dilam #sinhvien
+post_at: '2026-11-04 20:00'
+platforms: [TikTok, YouTube, Facebook]

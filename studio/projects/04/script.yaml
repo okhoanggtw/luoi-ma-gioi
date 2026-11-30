@@ -1,0 +1,31 @@
+# Video ảnh: tải 5 ảnh sản phẩm từ Shopee, đặt tên sp1.jpg ... sp5.jpg trong thư mục này (không cần raw.mp4).
+# Tùy chọn mỗi cảnh: zoom: [x, y, rộng, cao] (tỉ lệ 0-1), clip: "00:05-00:12", keys: "Ctrl + E"
+code: 4
+title: 5 món dưới 200k cho góc học tập
+headline: 5 món dưới 200k cho góc học tập
+hook: Hai trăm nghìn đồng đổi góc học tập như này.
+display_replace:
+  Hai trăm nghìn đồng: 200K
+scenes:
+- text: Một. Đế laptop gấp gọn, nâng màn hình ngang mắt, đỡ mỏi cổ.
+  image: sp1.jpg
+- text: Hai. Đèn LED kẹp bàn, ánh sáng vàng, chỉnh được độ sáng.
+  image: sp2.jpg
+- text: Ba. Lót chuột có kê tay, ngồi code cả tối không đau cổ tay.
+  image: sp3.jpg
+- text: Bốn. Giá đỡ điện thoại, vừa học online vừa xem tài liệu.
+  image: sp4.jpg
+- text: Năm. Hub USB, laptop ít cổng thì đây là cứu tinh.
+  image: sp5.jpg
+cta: Cả năm món ở link bio, mã số 04.
+product_line: 5 món cho góc học tập
+caption: 'Setup góc học tập dưới 200k/món 🛋️ Mã số 04 ở link bio (có link tiếp thị liên kết)
+
+  #gochoctap #setup #sinhvien #shopee
+
+  '
+post_at: '2026-11-05 12:00'
+platforms:
+- TikTok
+- YouTube
+- Facebook

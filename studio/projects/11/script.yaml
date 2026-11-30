@@ -1,0 +1,43 @@
+# Đọc Thread: tin nhắn làm quen ấn tượng nhất. Ảnh chụp từ Threads, máy làm mờ tên + avatar theo blur bên dưới.
+mode: thread
+code: 11
+title: Tin nhắn làm quen ấn tượng nhất
+hook: Tin nhắn làm quen ấn tượng nhất bạn từng nhận là gì?
+hook_title: Tin nhắn làm quen đỉnh nhất?!
+music: assets/music/andriih-funny-funny-music-585934.mp3   # nhạc nền Pixabay (không cần ghi nguồn)
+hook_sfx: assets/sfx/sfx5.mp3   # tiếng "boom"; 5 âm có sẵn: assets/sfx/sfx1..5.mp3
+scenes:
+  - image: post.png
+    text: Mọi người show tin nhắn làm quen mà gây ấn tượng nhất với mọi người đi. Tớ muốn xem và học hỏi.
+    blur: [[0, 0.1, 0.42, 0.33]]
+  - image: c1.png
+    text: 'Vào thẳng vấn đề. Anh: Skinship đi em. Em: Skip thì được nhé anh.'
+    blur: [[0, 0, 0.08, 0.19], [0.08, 0, 0.32, 0.12], [0.78, 0.06, 0.08, 0.14], [0.05, 0.42, 0.05, 0.12]]
+    sfx: assets/sfx/sfx2.mp3
+    sfx_at: end
+    fx: [shake]
+  - image: c2.png
+    text: 'Đừng ai học nha. Hây, chào em. Dạ có chuyện gì không ạ? Thấy em có thoang thoảng mùi kim chi. Em cũng đang ở Hàn à?'
+    blur: [[0, 0, 0.1, 0.11], [0.1, 0, 0.2, 0.075], [0.82, 0.03, 0.08, 0.08]]
+    sfx: assets/sfx/sfx4.mp3
+    sfx_at: end
+    fx: [shake]
+  - image: c3.png
+    text: 'Phụ nữ rất yêu. Xin chào. Ai vậy ạ? Mình muốn làm quen với bạn. Có thể cho mình xin mã QR tài khoản để biết tên bạn được không?'
+    blur: [[0.05, 0.04, 0.08, 0.09], [0.13, 0.04, 0.28, 0.055], [0.82, 0.04, 0.06, 0.07]]
+    sfx: assets/sfx/shelvis_makes_games-sus-meme-sound-181271.mp3
+    sfx_at: end
+    fx: [shake]
+  - image: c4.png
+    text: Nói cho em một bí mật nhé. Em là gu anh đấy.
+    blur: [[0, 0, 0.07, 0.09], [0.07, 0, 0.23, 0.06], [0.06, 0.32, 0.05, 0.16]]
+    sfx: assets/sfx/sfx3.mp3
+    sfx_at: end
+    fx: [shake]
+cta: Bạn thích câu nào nhất? Bình luận cho mình biết, và follow để xem phần hai nhé.
+follow_text: Follow để xem phần 2
+caption: |
+  Tin nhắn làm quen ấn tượng nhất 😂 Bạn chọn câu nào?
+  #docthread #tinnhan #lamquen #crush #giaitri
+post_at: '2026-11-03 20:00'
+platforms: [TikTok, YouTube, Facebook]

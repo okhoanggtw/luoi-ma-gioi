@@ -1,0 +1,113 @@
+# Tạo tự động từ C:\Users\4stuh\Desktop\thread\t1. Kiểm tra lại chữ (text:) rồi chạy: dung_video.bat 14
+mode: thread
+code: 14
+title: Làm sao để nhắn tin thú vị
+hook: Nhắn tin nhạt toẹt thì làm sao để thú vị hơn?
+hook_title: Làm sao để nhắn tin thú vị?!
+music: assets/music/mfcc-funny-comedy-sneaky-music-620907.mp3
+hook_sfx: assets/sfx/sfx5.mp3
+scenes:
+- image: post.png
+  text: Làm thế nào để trở thành người thú vị? Tớ thắc mắc mãi, ai cũng có cách trò chuyện siêu thú vị luôn ấy. Còn tớ thì nhắn tin nhạt toẹt, chả biết làm thế nào để hài hước trong tin nhắn. Sao các bạn có thể thú vị quá vậy?
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.1597222222222222
+  - - 0
+    - 0
+    - 0.1
+    - 0.2347222222222222
+- image: c1.png
+  text: Nếu nói bí quyết cho bạn biết thì còn gì là thú vị nữa.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3821138211382114
+  - - 0
+    - 0
+    - 0.1
+    - 0.5577235772357723
+  sfx: assets/sfx/sfx3.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c2.png
+  text: Nói kiểu bí ẩn vậy đó. Đó là người ta nói vậy chứ tớ cũng chưa rành nữa.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.23889705882352943
+  - - 0
+    - 0
+    - 0.1
+    - 0.39772058823529416
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c3.png
+  text: Bạn nghe câu người hài hước là người trải nhiều chưa? Muốn thú vị bạn phải trải nghiệm nhiều.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3597560975609756
+  - - 0
+    - 0
+    - 0.1
+    - 0.49146341463414633
+  sfx: assets/sfx/sfx4.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c4.png
+  text: Ai muốn nói chuyện với mình thì tự khắc họ thấy mình thú vị thôi à.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3933333333333333
+  - - 0
+    - 0
+    - 0.1
+    - 0.5373333333333333
+  sfx: assets/sfx/sfx1.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c5.png
+  text: Em ăn cơm chưa?
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.34
+  - - 0
+    - 0
+    - 0.11
+    - 0.55
+  sfx: assets/sfx/shelvis_makes_games-sus-meme-sound-181271.mp3
+  sfx_at: end
+  fx:
+  - shake
+  - flash
+cta: Còn bạn hay mở lời bằng câu gì? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: 'Làm sao để nhắn tin thú vị hơn? 😂 Câu cuối đúng là huyền thoại
+
+  #docthread #nhantin #crush #giaitri #sinhvien
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook

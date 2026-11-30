@@ -1,0 +1,49 @@
+# Cấu hình LMG Studio
+voice: vi-VN-NamMinhNeural     # giọng nam; giọng nữ: vi-VN-HoaiMyNeural
+rate: "+8%"                    # tốc độ đọc (+ là nhanh hơn)
+brand:
+  name: "Lười Mà Giỏi"
+  handle: "@luoimagioi"
+  bg: "#FFD23F"
+  ink: "#1E1E24"
+default_zoom: [0, 0, 0.6, 1]   # mặc định chỉ lấy 60% bên trái màn hình quay -> chữ to trên điện thoại
+                               # (quay điện thoại dọc thì ghi default_zoom: [0, 0, 1, 1] trong script.yaml)
+music: ""                      # đường dẫn nhạc nền không bản quyền (để trống = không nhạc)
+music_volume: 0.15
+telegram:
+  bot_token: ""                # lấy từ @BotFather
+  chat_id: ""                  # lấy từ @userinfobot
+poll_seconds: 30
+keep_build: false
+gameplay: assets/gameplay      # video đọc Thread: file hoặc thư mục gameplay TỰ QUAY (không reup)
+speak_replace:                 # video đọc Thread: teencode -> chữ đầy đủ để giọng AI đọc đúng
+  b: bạn
+  h: giờ
+  t: tớ
+  e: em
+  mk: mình
+  mn: mọi người
+  ctv: cộng tác viên
+  ny: người yêu
+  ko: không
+  k: không
+  kh: không
+  dc: được
+  đc: được
+  j: gì
+  vs: với
+  ng: người
+  mn: mọi người
+  bt: biết
+  z: vậy
+  r: rồi
+  cx: cũng
+  ae: anh em
+  bn: bạn
+  nyc: người yêu cũ
+  ny: người yêu
+  trc: trước
+display_replace:               # đọc một kiểu, phụ đề hiện kiểu khác
+  "Control E": "Ctrl + E"
+  "Control C": "Ctrl + C"
+  "Control V": "Ctrl + V"

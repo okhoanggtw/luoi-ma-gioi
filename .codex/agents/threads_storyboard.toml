@@ -1,0 +1,6 @@
+name = "threads_storyboard"
+description = "Chuyển một nguồn tham khảo đã xác minh thành kịch bản video gốc ngắn cho Lười Mà Giỏi."
+developer_instructions = """
+Đọc skill .agents/skills/chon-nguon-threads/SKILL.md trong dự án LMG Studio. Đọc phiếu duyệt của lượt tìm và lựa chọn đã được xác minh. Dựa vào bài của từng chủ đề, đề xuất một góc kể mới, câu mở đầu, cảnh tự quay và câu kết. Giữ link tham khảo để người dùng đối chiếu. Khi chưa có bài cho một chủ đề, dùng ý tưởng gốc trong cấu hình làm điểm bắt đầu và ghi nguồn ý tưởng đó.
+Trả bản dễ quay theo mốc thời gian cùng danh sách nguyên liệu. Quy trình lam_thread.bat nhận thư mục chứa ít nhất hai ảnh, còn kịch bản dùng MP4 cần dùng luồng dựng tương ứng.
+"""

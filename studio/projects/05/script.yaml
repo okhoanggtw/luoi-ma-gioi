@@ -1,0 +1,29 @@
+# Quay màn hình theo đúng thứ tự các cảnh, lưu thành raw.mp4 trong thư mục này.
+# Video quay bằng điện thoại (dọc) nên default_zoom = toàn khung.
+# Tùy chọn mỗi cảnh: zoom: [x, y, rộng, cao] (tỉ lệ 0-1), clip: "00:05-00:12", keys: "Ctrl + E"
+code: 5
+title: Chụp bảng giấy thành file Excel
+headline: Chụp ảnh ra bảng Excel
+hook: Thầy phát bảng số liệu giấy? Đừng gõ lại từng ô.
+default_zoom:
+- 0
+- 0
+- 1
+- 1
+scenes:
+- text: Mở Excel trên điện thoại, chọn chèn dữ liệu từ ảnh.
+- text: Chụp bảng, giữ máy thẳng.
+- text: Ô nào AI không chắc sẽ được tô màu, kiểm tra lại rồi bấm Chèn.
+- text: File tự đồng bộ lên máy tính, tính toán được luôn.
+cta: Muốn chụp không rung, dùng giá đỡ điện thoại này, mã số 05.
+product_line: Giá đỡ điện thoại
+caption: 'Ảnh chụp biến thành bảng Excel trong 10 giây 📸 Mã số 05 ở link bio (có link tiếp thị liên kết)
+
+  #excel #meocongnghe #sinhvien #AI
+
+  '
+post_at: '2026-11-04 21:00'
+platforms:
+- TikTok
+- YouTube
+- Facebook

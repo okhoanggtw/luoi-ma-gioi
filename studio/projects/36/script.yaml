@@ -1,0 +1,110 @@
+# Claude tự tìm trên Threads, đã duyệt chữ. Dựng: dung_video.bat 36
+mode: thread
+code: 36
+tone: funny
+title: Ôn thi trước bao nhiêu ngày
+hook: Bạn bắt đầu ôn thi cuối kỳ trước bao nhiêu ngày?
+hook_title: Ôn thi trước mấy ngày?!
+music: assets/music/andriih-funny-funny-music-585934.mp3
+hook_sfx: assets/sfx/sfx5.mp3
+scenes:
+- image: post.png
+  text: Chị tò mò xíu, mọi người thường bắt đầu ôn thi cuối kỳ trước bao nhiêu ngày
+    vậy? Có bạn ôn trước cả tháng, có bạn còn ba ngày mới bắt đầu học lại từ chương
+    một.
+  blur_top: 0
+  blur: []
+- image: c1.png
+  text: Chỉ cần qua môn thì ba ngày, học bổng thì một tháng.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3611111111111111
+  - - 0
+    - 0
+    - 0.1
+    - 0.5388888888888889
+  sfx: assets/sfx/sfx3.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c2.png
+  text: Đêm trước khi thi em bắt đầu học chương đầu tiên.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.35185185185185186
+  - - 0
+    - 0
+    - 0.1
+    - 0.5351851851851852
+  sfx: assets/sfx/sfx1.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c3.png
+  text: Thi xong mới ôn.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3611111111111111
+  - - 0
+    - 0
+    - 0.1
+    - 0.5277777777777778
+  sfx: assets/sfx/sfx1.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c4.png
+  text: À, mình một đêm cân cả kỳ. Ví dụ thi xong môn trước, còn khoảng năm ngày mới
+    thi môn này, mình ngủ hết bốn ngày, và ngày cuối soạn đề cương và ôn thi.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.25333333333333335
+  - - 0
+    - 0
+    - 0.1
+    - 0.36933333333333335
+  sfx: assets/sfx/sfx3.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c5.png
+  text: 'Hai đêm trước khi thi: đêm thứ nhất mở sách ra, thôi kệ còn ngày mai. Đêm
+    thứ hai vừa học vừa chửi, thức trắng luôn.'
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.2751937984496124
+  - - 0
+    - 0
+    - 0.1
+    - 0.4565891472868217
+  sfx: assets/sfx/sfx1.mp3
+  sfx_at: end
+  fx:
+  - shake
+  - flash
+cta: Bạn nghĩ sao? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: 'Bạn thuộc team ôn trước 1 tháng hay team 1 đêm cân cả kỳ?
+
+  #docthread #threads #sinhvien #thicuoiky #onthi
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook

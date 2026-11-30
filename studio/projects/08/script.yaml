@@ -1,0 +1,26 @@
+# Quay màn hình theo đúng thứ tự các cảnh, lưu thành raw.mp4 trong thư mục này.
+# Tùy chọn mỗi cảnh: zoom: [x, y, rộng, cao] (tỉ lệ 0-1), clip: "00:05-00:12", keys: "Ctrl + E"
+code: 8
+title: Làm slide thuyết trình trong 2 phút
+headline: 10 trang slide trong 2 phút
+hook: Mười trang slide thuyết trình, làm trong hai phút.
+display_replace:
+  Mười trang: 10 trang
+  hai phút: 2 phút
+scenes:
+- text: Vào Gamma, đăng ký miễn phí có sẵn lượt dùng.
+- text: Dán dàn ý bài thuyết trình, chọn số trang và giao diện.
+- text: Chờ khoảng một phút.
+- text: Sửa lại nội dung cho đúng, xuất ra PowerPoint hoặc PDF. Nhớ kiểm tra số liệu, AI có thể viết sai.
+cta: Thuyết trình chuyên nghiệp hơn với bút trình chiếu này, mã số 08.
+product_line: Bút trình chiếu
+caption: 'Slide đẹp không cần biết thiết kế 🎤 Mã số 08 ở link bio (có link tiếp thị liên kết)
+
+  #thuyettrinh #slide #gamma #AI #sinhvien
+
+  '
+post_at: '2026-11-08 12:00'
+platforms:
+- TikTok
+- YouTube
+- Facebook

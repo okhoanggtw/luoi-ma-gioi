@@ -1,0 +1,106 @@
+# Tạo tự động từ C:\Users\4stuh\Desktop\thread\t3. Kiểm tra lại chữ (text:) rồi chạy: dung_video.bat 16
+mode: thread
+code: 16
+tone: calm
+title: Gặp người giỏi rồi gu thay đổi mãi mãi
+hook: Một khi đã gặp người vừa giỏi vừa có chiều sâu, gu của bạn sẽ thay đổi mãi mãi?
+hook_title: Gặp người giỏi rồi, gu đổi mãi mãi?
+music: assets/music/tatamusic-funny-funny-music-595118.mp3
+hook_sfx: assets/sfx/sfx5.mp3
+scenes:
+- image: post.png
+  text: Một khi đã có cơ hội tiếp xúc với những người vừa giỏi giang vừa có tri thức, gu của chúng mình gần như sẽ thay đổi mãi mãi. Sau đó rất khó để bị thu hút bởi một người chỉ có nhan sắc mà chẳng có chiều sâu.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.2966507177033493
+  - - 0
+    - 0
+    - 0.1
+    - 0.40574162679425835
+  - - 0
+    - 0.6047846889952153
+    - 0.25895316804407714
+    - 0.11052631578947365
+  - - 0
+    - 0.6047846889952153
+    - 0.10055096418732783
+    - 0.19999999999999996
+- image: c1.png
+  text: 'Mấy người giỏi mình từng tiếp xúc có một điểm chung: ở cạnh họ, mình thấy được lắng nghe. Họ không cố nói hay. Họ hỏi thêm một câu khi mình kể, nhớ chuyện cũ để hỏi lại, và nói thẳng ý mình mà không làm ai khó chịu.'
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.287292817679558
+  - - 0
+    - 0
+    - 0.1
+    - 0.4066298342541436
+  sfx: assets/sfx/sfx3.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c2.png
+  text: 'Hồi trước mình đọc được một câu: càng lớn, càng thấy sự thu hút của một bộ não đẹp mới khiến mọi mối quan hệ bền vững, hơn cả ngoại hình, tiền bạc hay danh tiếng.'
+  blur_top: 0.25
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.23076923076923078
+  - - 0
+    - 0
+    - 0.1
+    - 0.38461538461538464
+  sfx: assets/sfx/sfx4.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c3.png
+  text: Nhan sắc có thể gây ấn tượng ở cái nhìn đầu tiên, nhưng nếu mở miệng ra mà trống rỗng thì sự thu hút cũng bay đi trong một nốt nhạc. Gu một khi đã được nâng cấp thì chỉ có tiến, chứ không hạ chuẩn xuống được nữa.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.20883534136546184
+  - - 0
+    - 0
+    - 0.1
+    - 0.2955823293172691
+  sfx: assets/sfx/sfx4.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c4.png
+  text: Sự thật là vậy đó. Nhưng đã như vậy thì mình cũng phải phấn đấu giỏi ngang người ta, thì mới mong có bồ. Còn không thì ế dài dài.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.30994152046783624
+  - - 0
+    - 0
+    - 0.1
+    - 0.43625730994152045
+  sfx: assets/sfx/sfx3.mp3
+  sfx_at: end
+  fx:
+  - shake
+  - flash
+cta: Còn bạn, điều gì ở một người khiến bạn bị thu hút nhất? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: 'Gặp người giỏi rồi, gu thay đổi mãi mãi 🧠✨ Còn bạn bị thu hút bởi điều gì?
+
+  #docthread #gu #tinhyeu #sinhvien #phattrienbanthan
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook

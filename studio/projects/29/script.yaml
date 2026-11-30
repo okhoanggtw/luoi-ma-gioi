@@ -1,0 +1,109 @@
+# Claude tự tìm trên Threads, đã duyệt chữ. Dựng: dung_video.bat 29
+mode: thread
+code: 29
+tone: calm
+title: Ở trọ một mình
+hook: 'Ở trọ một mình: sướng hay hối hận?'
+hook_title: Ở trọ một mình?!
+music: assets/music/calm/fassounds-good-night-lofi-cozy-chill-music-160166.mp3
+scenes:
+- image: post.png
+  text: Hỏi thật nha. Mấy bạn ở trọ một mình, ngoài tự do, có không gian riêng ra,
+    thì có gặp khó khăn hay bất tiện gì không? Và có hối hận gì khi ở một mình không?
+  blur_top: 0
+  blur: []
+- image: c1.png
+  text: Con bạn t trọ một mình ngay tầng một, xong nửa đêm có đứa giật cửa. Sợ quá
+    nhắn chủ check cam, nhưng chủ bảo nhà có người ốm với vừa đẻ nên thông cảm. Hôm
+    sau, con bé ở tầng trên cũng bị tiếng cạy khoá nửa đêm, nó hét to thế là đứa kia
+    chạy mất. Các bạn nữ ở trọ nhớ chọn chỗ nào an ninh tốt nhé.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.16299559471365638
+  - - 0
+    - 0
+    - 0.1
+    - 0.2634361233480176
+- image: c2.png
+  text: Nọ t cũng bị, ông chủ trọ thì coi như không có chuyện gì, còn bảo chắc người
+    ta trêu. Trêu gì một giờ sáng! T đã rất sợ, khóc dữ lắm, gọi đường dây nóng công
+    an phường còn không ai nghe. Ngoài cửa phòng t lại không có cam, khổ thật.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.24375
+  - - 0
+    - 0
+    - 0.1
+    - 0.36375
+- image: c3.png
+  text: 'Ở một mình cho mình nhiều trải nghiệm tự lập lắm, cũng thú vị, trừ lúc bệnh
+    thôi. Nếu bạn tính ra riêng thì có một điều: đừng bao giờ kể ai nghe là mình đang
+    ở một mình. Người ta hỏi không có bạn ở chung à, thì cứ bảo ở với bạn trai, bạn
+    trai đi làm rồi. Có ban công thì lâu lâu treo đồ nam ra. Cẩn tắc vô áy náy.'
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.18446601941747573
+  - - 0
+    - 0
+    - 0.1
+    - 0.2893203883495145
+- image: c4.png
+  text: Không nha bà, hối hận vì không ra ở một mình sớm hơn. Tự do, muốn làm gì thì
+    làm, điều hòa muốn bật thì bật, tắt thì tắt. Tự giữ vệ sinh riêng, không ảnh hưởng
+    ai. Có cái là tiền phòng hơi căng thôi.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.2345679012345679
+  - - 0
+    - 0
+    - 0.1
+    - 0.3753086419753086
+- image: c5.png
+  text: Ở một mình sướng thật. Buồn thì ra ngoài gặp bạn bè, tuyệt đối đừng ở chung.
+    Ở chung một thời gian, bạn thân cũng thành người dưng. Nhân chứng sống đây.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.2695035460992908
+  - - 0
+    - 0
+    - 0.1
+    - 0.42269503546099285
+- image: c6.png
+  text: Sao từ bạn thân mà thành người dưng vậy cậu? Tui còn đang tính ở với bạn thân.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.33613445378151263
+  - - 0
+    - 0
+    - 0.1
+    - 0.48739495798319327
+cta: Bạn nghĩ sao? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: 'Ở trọ một mình: tự do hay rủi ro? Mẹo an toàn cho bạn nữ ở trọ trong bình
+  luận.
+
+  #docthread #threads #otro #sinhvien #fyp
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook

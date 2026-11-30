@@ -1,0 +1,114 @@
+# Claude tự tìm trên Threads, đã duyệt chữ. Dựng: dung_video.bat 27
+mode: thread
+code: 27
+tone: calm
+title: Đi làm có khóc không
+hook: Đi làm, bạn đã bao giờ khóc ở công ty chưa?
+hook_title: Đi làm có khóc không?
+music: assets/music/calm/fassounds-good-night-lofi-cozy-chill-music-160166.mp3
+scenes:
+- image: post.png
+  text: Mọi người đi làm có khóc không? Mình hai chín tuổi, làm lead marketing, đang
+    ngồi khóc luôn tại công ty chứ không cần về nhà khóc. Tư bản ơi, thật độc ác.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.38524590163934425
+  - - 0
+    - 0
+    - 0.1
+    - 0.5229508196721311
+- image: c1.png
+  text: 'Bữa tui đọc ở đâu được một câu: nếu như bạn chưa từng khóc ở chỗ làm, nghĩa
+    là bạn chưa thật sự đi làm. Má, có mấy lần tui chui vô toilet khóc quá trời luôn,
+    cảm thấy làm người lớn thật sự quá mệt mỏi.'
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.23030303030303031
+  - - 0
+    - 0
+    - 0.1
+    - 0.37575757575757573
+- image: c2.png
+  text: Yeah, làm người lớn thật mệt ý. Tui hay trốn đi khóc, hoặc về ôm chồng khóc,
+    vì không muốn các em trong team thấy, nhưng nay mệt quá tui đã không kìm chế được.
+    Thôi thì phải ráng thôi bà nhỉ.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.21052631578947367
+  - - 0
+    - 0
+    - 0.1
+    - 0.3157894736842105
+- image: c3.png
+  text: Tuổi hai hai đi thực tập, khóc trong nhà vệ sinh. Tuổi hai ba vừa đánh máy
+    vừa khóc. Tuổi hai bốn khóc trong văn phòng sau khi nộp deadline. Tuổi hai lăm
+    khóc vì thất nghiệp. Tuổi hai sáu trùm chăn khóc trong văn phòng. Giờ đang thất
+    nghiệp, vẫn khóc.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.14212871287128712
+  - - 0
+    - 0
+    - 0.1
+    - 0.27876237623762373
+- image: c4.png
+  text: Mom ơi, title nào thì mình cũng khóc thôi mom ơi. Ôm, cố lên.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.2429237288135593
+  - - 0
+    - 0
+    - 0.1
+    - 0.36495762711864405
+- image: c5.png
+  text: Hai chín tuổi mở agency marketing và vẫn khóc mỗi ngày.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.40594059405940597
+  - - 0
+    - 0
+    - 0.1
+    - 0.6079207920792079
+- image: c6.png
+  text: 'T thì không khóc, t đang muốn đập đồ vì tức. Đang kìm chế đến run tay đây.
+    Miệng vẫn đang lẩm nhẩm: what doesn''t kill you makes you stronger. Cố lên bạn
+    đồng niên.'
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.2597402597402597
+  - - 0
+    - 0
+    - 0.1
+    - 0.5402597402597402
+cta: Bạn nghĩ sao? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: 'Đi làm bao lâu thì bạn khóc ở công ty lần đầu? Kể nghe với.
+
+  #docthread #threads #dilam #nguoilon #sinhvien
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook

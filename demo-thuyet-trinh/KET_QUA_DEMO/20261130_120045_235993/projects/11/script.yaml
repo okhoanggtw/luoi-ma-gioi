@@ -1,0 +1,50 @@
+# Tạo tự động từ C:\Users\4stuh\Desktop\luoimagioi\lmg-studio\demo-thuyet-trinh\KET_QUA_DEMO\20261130_120045_235993\anh_vao. Kiểm tra lại chữ (text:) rồi chạy: dung_video.bat 11
+mode: thread
+code: 11
+tone: funny
+title: Ngành gì kiếm được nhiều tiền mà
+hook: Ngành gì kiếm được nhiều tiền mà ít người biết?
+hook_title: Ngành gì kiếm được nhiều tiền mà?!
+music: assets/music/tatamusic-funny-funny-music-595118.mp3
+hook_sfx: assets/sfx/sfx5.mp3
+scenes:
+- image: post.png
+  text: Ngành gì kiếm được nhiều tiền mà ít người biết?
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3617886178861789
+  - - 0
+    - 0
+    - 0.11948790896159317
+    - 0.5130081300813008
+- image: c1.png
+  text: Làm mâm ngũ quả lễ, đám,... trước khi biết sao khi tiếp xúc mới biết doanh thu khủng, ngày vài triệu chục triệu là bình thường
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3102189781021898
+  - - 0
+    - 0
+    - 0.08591885441527446
+    - 0.4547445255474452
+  sfx: assets/sfx/sfx4.mp3
+  sfx_at: end
+  fx:
+  - shake
+  - flash
+cta: Bạn nghĩ sao? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: 'Ngành gì kiếm được nhiều tiền mà ít người biết? 😂 Bạn nghĩ sao?
+
+  #docthread #threads #sinhvien #giaitri #fyp
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook

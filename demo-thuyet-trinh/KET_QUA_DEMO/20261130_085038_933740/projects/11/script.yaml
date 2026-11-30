@@ -1,0 +1,50 @@
+# Tạo tự động từ C:\Users\4stuh\Desktop\luoimagioi\lmg-studio\demo-thuyet-trinh\KET_QUA_DEMO\20261130_085038_933740\anh_vao. Kiểm tra lại chữ (text:) rồi chạy: dung_video.bat 11
+mode: thread
+code: 11
+tone: funny
+title: Chị tò mò xíu, mọi người thường
+hook: Chị tò mò xíu, mọi người thường bắt đầu ôn thi cuối kỳ trước bao nhiêu ngày z?
+hook_title: ssssssssssssssss
+music: assets/music/tatamusic-funny-funny-music-595118.mp3
+hook_sfx: assets/sfx/sfx5.mp3
+scenes:
+- image: post.png
+  text: Chị tò mò xíu, mọi người thường bắt đầu ôn thi cuối kỳ trước bao nhiêu ngày z )))). Có bạn ôn trước cả tháng, có bạn còn 3 ngày mới bắt đầu học lại từ chương
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.23004
+  - - 0
+    - 0
+    - 0.1
+    - 0.38844
+- image: c1.png
+  text: Chỉ cần qua môn thì 3 ngày, học bổng thì 1 tháng
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.3611111111111111
+  - - 0
+    - 0
+    - 0.1
+    - 0.5388888888888889
+  sfx: assets/sfx/sfx4.mp3
+  sfx_at: end
+  fx:
+  - shake
+  - flash
+cta: Bạn nghĩ sao? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: 'Chị tò mò xíu, mọi người thường bắt đầu ôn thi cuối kỳ trước bao nhiêu ngày z? 😂 Bạn nghĩ sao?
+
+  #docthread #threads #sinhvien #giaitri #fyp
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook

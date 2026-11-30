@@ -1,0 +1,108 @@
+# Claude tự tìm trên Threads, đã duyệt chữ. Dựng: dung_video.bat 26
+mode: thread
+code: 26
+tone: funny
+title: Dấu hiệu công ty sắp toang
+hook: Dấu hiệu nào cho thấy công ty bạn sắp toang?
+hook_title: Công ty sắp toang?!
+music: assets/music/andriih-funny-funny-music-585934.mp3
+hook_sfx: assets/sfx/sfx5.mp3
+scenes:
+- image: post.png
+  text: 'Topic: dấu hiệu một công ty sắp toang.'
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.12
+    - 0.3
+- image: c1.png
+  text: Chia nhỏ thời gian trả lương, hay còn gọi là trả góp lương. Thấy nhân sự lục
+    đục ra vào nhiều. Ngày họp ba lần. Ra quy định phạt chứ không thấy thưởng.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.2107720588235294
+  - - 0
+    - 0
+    - 0.1
+    - 0.3872426470588235
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c2.png
+  text: Quá rủi ro để chia sẻ. Hãy bắt đầu từ góc độ quản lý nhé. Một, budget cho
+    bộ phận bị bóp, headcount giảm, hạn chế tuyển thêm. Hai, các gói thầu, dự án liên
+    tục fail từ nhỏ tới to. Nhỏ thì không bõ mà to thì không tới lượt. Ba, lãnh đạo
+    thường xuyên nhắc đến value và năng lực trong các cuộc họp. Bốn, không thu hồi
+    được công nợ, gãy dòng tiền, tiếp đến là chậm lương và nợ lương. Năm, con bài
+    niềm tin.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.16216216216216217
+  - - 0
+    - 0
+    - 0.1
+    - 0.24864864864864866
+  sfx: assets/sfx/sfx2.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c3.png
+  text: Đọc xong em rén ngang.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.36585365853658536
+  - - 0
+    - 0
+    - 0.1
+    - 0.6000000000000001
+  sfx: assets/sfx/sfx4.mp3
+  sfx_at: end
+  fx:
+  - shake
+- image: c4.png
+  text: 'Cho nhân viên đi du lịch. Cách đây tám năm, công ty cũ của t Tết âm cho cả
+    công ty đi du lịch ba ngày hai đêm. Sau đó mùng năm Tết, công đoàn nhắn tin: công
+    ty giải thể rồi, mai đừng đi làm nhé. Vãi, thế có thanh toán đầy đủ lương không
+    ạ?'
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.18974358974358974
+  - - 0
+    - 0
+    - 0.1
+    - 0.28205128205128205
+  - - 0.1
+    - 0.7
+    - 0.4
+    - 0.17
+  sfx: assets/sfx/shelvis_makes_games-sus-meme-sound-181271.mp3
+  sfx_at: end
+  fx:
+  - shake
+  - flash
+cta: Bạn nghĩ sao? Bình luận cho mình biết, và follow để xem tiếp nhé.
+follow_text: Follow để xem tiếp
+caption: 'Dấu hiệu công ty sắp toang: trả góp lương, họp 3 lần một ngày, hay… cho
+  đi du lịch? Công ty bạn dính mấy cái?
+
+  #docthread #threads #dilam #congso #fyp
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook

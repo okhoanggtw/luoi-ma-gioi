@@ -1,0 +1,125 @@
+# Tạo tự động từ t6, đã duyệt chữ. Dựng: dung_video.bat 23
+mode: thread
+code: 23
+tone: calm
+title: Ở cạnh người né tránh gắn bó
+hook: Làm sao để ở cạnh một người có kiểu gắn bó né tránh?
+hook_title: Yêu người né tránh gắn bó?
+music: assets/music/calm/fassounds-good-night-lofi-cozy-chill-music-160166.mp3
+scenes:
+- image: post.png
+  text: Làm sao để có thể ở cạnh và xoa dịu cho người có xu hướng gắn bó né tránh?
+    Điều mà họ cần là gì vậy mọi người?
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.4540229885057471
+  - - 0
+    - 0
+    - 0.1
+    - 0.5781609195402299
+- image: c1.png
+  text: Là một người có tính cách trên, nếu nhận thức được bản thân và muốn thay đổi,
+    thì t cần người đấy cho t cảm giác an toàn, chân thật và kiên nhẫn hơn mức bình
+    thường. Nhưng chỉ nên tiếp cận nếu họ open thôi bạn ạ, còn không thì vấn đề của
+    ai người đấy vẫn phải tự giải quyết thôi.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.32
+  - - 0
+    - 0
+    - 0.1
+    - 0.41600000000000004
+- image: c2.png
+  text: Bạn nhắm bạn đủ bao dung không? Khó lắm đấy, vì mình cũng né tránh, mà mình
+    từng không biết mình né tránh. Người yêu mình thương mình cực kì, vẫn quyết định
+    ở lại sau bao lần mình đẩy đi xa. Bây giờ em ấy không còn là người yêu mình nữa
+    thì mình mới nhận ra là mình né tránh, có thay đổi thì cũng muộn rồi, vì mình
+    làm tổn thương em ấy nhiều quá. Những người như tụi t khuyên bạn là không nên
+    gánh trách nhiệm này, vì bạn sẽ bị đối xử tệ lắm đấy. Nếu bạn đủ quan trọng với
+    người yêu bạn, thì người yêu bạn sẽ giác ngộ là phải thay đổi sau khi bạn rời
+    đi.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.25196850393700787
+  - - 0
+    - 0
+    - 0.1
+    - 0.3464566929133858
+- image: c3.png
+  text: T là người như vậy. T nghĩ là bạn không có trách nhiệm phải ở cạnh và xoa
+    dịu, rồi để bản thân bị tổn thương.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.23358552631578944
+  - - 0
+    - 0
+    - 0.1
+    - 0.5177960526315788
+  - - 0
+    - 0.5434210526315789
+    - 0.29277566539923955
+    - 0.193421052631579
+  - - 0
+    - 0.5434210526315789
+    - 0.12420785804816223
+    - 0.3500000000000001
+- image: c4.png
+  text: Hãy cho họ thời gian để làm quen. Mỗi ngày bạn hãy đến và ngồi đó, mỗi ngày
+    họ sẽ nhích lại gần bạn thêm một chút, hãy kiên nhẫn. Vì họ là những người đáng
+    thương, có thể là tổn thất, mất mát, hoặc một điều gì đó cực kỳ tổn thương trong
+    quá khứ, khiến họ luôn nghi ngờ và tự ti, vậy nên hãy kiên nhẫn, cho họ thời gian.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.1694915254237288
+  - - 0
+    - 0
+    - 0.1
+    - 0.2847457627118644
+  - - 0
+    - 0.6305084745762711
+    - 0.24127465857359637
+    - 0.16610169491525428
+  - - 0
+    - 0.6305084745762711
+    - 0.08
+    - 0.3005649717514125
+- image: c5.png
+  text: Không nổi đâu bạn ơi. Hoá điên luôn á. Và nghi ngờ bản thân mình có vấn đề
+    luôn.
+  blur_top: 0
+  blur:
+  - - 0
+    - 0
+    - 0.9
+    - 0.26174496644295303
+  - - 0
+    - 0
+    - 0.1
+    - 0.3906040268456376
+cta: Bạn đứng về phía bình luận nào? Kể cho mình nghe nhé.
+follow_text: Follow để xem tiếp
+caption: 'Yêu một người có kiểu gắn bó né tránh: nên kiên nhẫn ở lại, hay nên giữ
+  mình? Bạn đứng về phía bình luận nào?
+
+  #docthread #threads #tinhyeu #ganbonetranh #sinhvien
+
+  '
+platforms:
+- TikTok
+- YouTube
+- Facebook
